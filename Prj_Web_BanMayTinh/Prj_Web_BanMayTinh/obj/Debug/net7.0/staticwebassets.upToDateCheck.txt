@@ -1,0 +1,8 @@
+wwwroot\css\bootstrap.min.css
+wwwroot\favicon.ico
+wwwroot\images\32798f80-37b7-4b7a-9d3a-9e3bdbd145e4.png
+wwwroot\images\banner1.png
+wwwroot\images\banner2.png
+wwwroot\images\banner3.png
+wwwroot\images\f95d9e2b-1470-4646-bbcf-3e2a1ae381d3.png
+wwwroot\images\NoImage.png

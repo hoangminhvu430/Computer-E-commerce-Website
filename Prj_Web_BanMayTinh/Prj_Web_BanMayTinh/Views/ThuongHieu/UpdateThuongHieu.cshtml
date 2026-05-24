@@ -1,0 +1,24 @@
+﻿@model ThuongHieuDTO
+@{
+    Layout = "_AdminLayout";
+    ViewData["Title"] = "UpdateThuongHieu";
+}
+@* @Html.ValidationSummary() *@
+<div style="width:50%">
+    <h2> Update Thuong hieu </h2>
+    <a asp-action="Index" asp-controller="ThuongHieu" class="btn btn-primary">Back</a>
+    <form asp-action="UpdateThuongHieu">
+        <input type="hidden" asp-for="Id" />
+
+        <div class="my-2">
+            <label>Thuong hieu</label>
+            <input type="text" class="form-control" asp-for="TenThuongHieu" />
+            <span asp-validation-for="TenThuongHieu" class="text-danger"></span>
+        </div>
+
+        <div class="my-2">
+            <button type="submit" class="btn btn-info">Update</button>
+        </div>
+    </form>
+</div>
+

@@ -1,0 +1,52 @@
+﻿@model IEnumerable<SanPham>
+@{
+    Layout = "_AdminLayout";
+    ViewData["Title"] = "Index";
+}
+
+<h2>LapTop</h2>
+
+<a asp-action="AddSanPham" asp-controller="SanPham" class="btn btn-primary">Add More</a>
+
+@if (Model?.Count() > 0)
+{
+    <table class="table table-striped my-2">
+        <tr>
+            <th>Image</th>
+            <th>San pham</th>
+            <th>Mo ta</th>
+            <th>Thuong hieu</th>
+            <th>Price</th>
+            <th>Action</th>
+        </tr>
+
+        @foreach (var sp in Model)
+        {
+            <tr>
+                <td>
+                    @if (string.IsNullOrWhiteSpace(sp.HinhAnh))
+                    {
+                        <img src="/Images/NoImage.png" style="width:80px;height:100px" alt="laptop image" />
+                    }
+                    else
+                    {
+                        <img src="/images/@sp.HinhAnh" style="width:80px;height:100px" alt="laptop image" />
+                    }
+                </td>
+                <td>@sp.TenSanPham</td>
+                <td>@sp.MoTa</td>
+                <td>@sp.ThuongHieu.TenThuongHieu</td>
+                <td>@sp.Gia</td>
+                <td>
+                    <a asp-action="UpdateSanPham" asp-controller="SanPham" asp-route-id="@sp.MaSanPham" class="btn btn-success">Edit</a>
+                    <a asp-action="DeleteSanPham" asp-controller="SanPham" asp-route-id="@sp.MaSanPham" class="btn btn-danger" onclick="return window.confirm('Are you sure?')">Delete</a>
+                </td>
+            </tr>
+        }
+    </table>
+}
+else
+{
+    <h3>No records</h3>
+}
+

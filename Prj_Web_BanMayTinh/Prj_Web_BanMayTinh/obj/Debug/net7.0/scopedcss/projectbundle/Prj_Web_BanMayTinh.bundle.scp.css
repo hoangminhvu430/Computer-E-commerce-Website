@@ -1,0 +1,141 @@
+/* _content/Prj_Web_BanMayTinh/Views/Shared/_AdminLayout.cshtml.rz.scp.css */
+body[b-vg6qb2ctpl] {
+    padding: 0;
+    margin: 0;
+}
+
+*[b-vg6qb2ctpl] {
+    scrollbar-width: thin;
+    scrollbar-color: #486888 #f1f1f1;
+}
+
+    *[b-vg6qb2ctpl]::-webkit-scrollbar {
+        width: 12px; /* Width of the scrollbar */
+    }
+
+    *[b-vg6qb2ctpl]::-webkit-scrollbar-track {
+        background: #f1f1f1; /* Color of the track */
+    }
+
+    *[b-vg6qb2ctpl]::-webkit-scrollbar-thumb {
+        background: #486888; /* Color of the thumb */
+        border-radius: 20px; /* Rounded corners of the thumb */
+    }
+
+        *[b-vg6qb2ctpl]::-webkit-scrollbar-thumb:hover {
+            background: #486888; /* Color of the thumb on hover */
+        }
+
+.main-contaier[b-vg6qb2ctpl] {
+    display: flex;
+    width: 100vw;
+    height: 100vh;
+}
+
+.sidenav[b-vg6qb2ctpl] {
+    height: 100%;
+    width: 250px;
+    background-color: #2c3e50;
+    padding-top: 15px;
+}
+
+.navigation-link[b-vg6qb2ctpl] {
+    text-decoration: none;
+    font-size: 17px;
+    color: #ffffff;
+    display: block;
+}
+
+.sidenav a:hover[b-vg6qb2ctpl] {
+    background-color: #476584;
+    color: #ffffff !important;
+}
+
+.sidenav a[b-vg6qb2ctpl] {
+    padding: 10px 15px;
+}
+
+.right-panel[b-vg6qb2ctpl] {
+    display: flex;
+    flex-grow: 1;
+    flex-direction: column;
+    overflow-y: auto;
+}
+
+.nav-bar[b-vg6qb2ctpl] {
+    background-color: #486888;
+    color: #ffffff;
+    padding: 10px 20px;
+    font-size: 18px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.nav-actions[b-vg6qb2ctpl] {
+    display: flex;
+    gap: 5px;
+}
+
+    .nav-actions button[b-vg6qb2ctpl] {
+        border: none;
+        background: none;
+    }
+
+        .nav-actions a:hover[b-vg6qb2ctpl],
+        .nav-actions button:hover[b-vg6qb2ctpl] {
+            color: rgb(241, 241, 241);
+        }
+
+.content[b-vg6qb2ctpl] {
+    padding: 20px;
+}
+/* _content/Prj_Web_BanMayTinh/Views/Shared/_Layout.cshtml.rz.scp.css */
+/* Please see documentation at https://docs.microsoft.com/aspnet/core/client-side/bundling-and-minification
+for details on configuring this project to bundle and minify static web assets. */
+
+a.navbar-brand[b-v86uzi0ke4] {
+  white-space: normal;
+  text-align: center;
+  word-break: break-all;
+}
+
+a[b-v86uzi0ke4] {
+  color: #0077cc;
+}
+
+.btn-primary[b-v86uzi0ke4] {
+  color: #fff;
+  background-color: #1b6ec2;
+  border-color: #1861ac;
+}
+
+.nav-pills .nav-link.active[b-v86uzi0ke4], .nav-pills .show > .nav-link[b-v86uzi0ke4] {
+  color: #fff;
+  background-color: #1b6ec2;
+  border-color: #1861ac;
+}
+
+.border-top[b-v86uzi0ke4] {
+  border-top: 1px solid #e5e5e5;
+}
+.border-bottom[b-v86uzi0ke4] {
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.box-shadow[b-v86uzi0ke4] {
+  box-shadow: 0 .25rem .75rem rgba(0, 0, 0, .05);
+}
+
+button.accept-policy[b-v86uzi0ke4] {
+  font-size: 1rem;
+  line-height: inherit;
+}
+
+.footer[b-v86uzi0ke4] {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  white-space: nowrap;
+  line-height: 60px;
+}
+

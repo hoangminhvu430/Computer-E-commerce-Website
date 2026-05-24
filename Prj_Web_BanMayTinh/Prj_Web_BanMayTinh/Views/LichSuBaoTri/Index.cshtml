@@ -1,0 +1,160 @@
+﻿@model IEnumerable<Prj_Web_BanMayTinh.Models.LichSuBaoTri>
+@{
+    ViewData["Title"] = "Danh Sách Lịch Sử Bảo Trì";
+    Layout = "_AdminLayout";
+}
+
+<div class="container mt-4">
+    <div class="d-flex justify-content-between align-items-center mb-3">
+        <h2><i class="fas fa-history"></i> @ViewData["Title"]</h2>
+    </div>
+
+    <!-- Hiển thị thông báo nếu có -->
+    @if (TempData["SuccessMessage"] != null)
+    {
+        <div class="alert alert-success alert-dismissible fade show" role="alert">
+            <i class="fas fa-check-circle"></i> @TempData["SuccessMessage"]
+            <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+        </div>
+    }
+
+    <div class="card shadow">
+        <div class="card-body">
+            <div class="table-responsive">
+                <table class="table table-striped table-hover">
+                    <thead class="table-dark">
+                        <tr>
+                            <th>STT</th>
+                            <th>Mã Đăng Ký</th>
+                            <th>Khách hàng</th>
+                            <th>Sản phẩm</th>
+                            <th>Ngày Bảo Trì</th>
+                            <th>Nội Dung</th>
+                            <th>Hành động</th>
+                            <th class="text-end">Chi Phí</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @if (Model != null && Model.Any())
+                        {
+                            int stt = 1;
+                            foreach (var item in Model)
+                            {
+                                <tr>
+                                    <td>@stt</td>
+                                    <td>
+                                        <span class="badge bg-primary">DK-@item.MaDK</span>
+                                    </td>
+                                    <td>
+                                        @if (item.DangKyBaoTri?.DonHang != null)
+                                        {
+                                            <strong>@item.DangKyBaoTri.DonHang.Name</strong>
+                                
+                                            <br />
+                                            <small class="text-muted">ĐH: @item.DangKyBaoTri.DonHang.MaDonHang</small>
+                                        }
+                                        else
+                                        {
+                                            <span class="text-muted">N/A</span>
+                                        }
+                                    </td>
+                                    <td>
+                                        @if (item.DangKyBaoTri?.SanPham != null)
+                                        {
+                                            @item.DangKyBaoTri.SanPham.TenSanPham
+                                        }
+                                        else
+                                        {
+                                            <span class="text-muted">N/A</span>
+                                        }
+                                    </td>
+                                    <td>
+                                        <i class="fas fa-calendar"></i>
+                                        @item.NgayBaoTri.ToString("dd/MM/yyyy")
+                                        <br />
+                                        <small class="text-muted">@item.NgayBaoTri.ToString("HH:mm")</small>
+                                    </td>
+                                    <td>
+                                        @if (!string.IsNullOrEmpty(item.NoiDung))
+                                        {
+                                            if (item.NoiDung.Length > 80)
+                                            {
+                                                <span data-bs-toggle="tooltip" title="@item.NoiDung">
+                                                    @item.NoiDung.Substring(0, 80)...
+                                                </span>
+                                            }
+                                            else
+                                            {
+                                                @item.NoiDung
+                                            }
+                                        }
+                                        else
+                                        {
+                                            <span class="text-muted"><i>Chưa có nội dung</i></span>
+                                        }
+                                    </td>
+                                    <td class="text-center">
+                                        <form asp-action="Delete" method="post" onsubmit="return confirm('Bạn có chắc muốn xóa lịch sử bảo trì này?');">
+                                            <input type="hidden" name="id" value="@item.MaLichSu" />
+                                            <button type="submit" class="btn btn-sm btn-danger">
+                                                <i class="fas fa-trash-alt"></i> Xóa
+                                            </button>
+                                        </form>
+                                    </td>
+                                    <td class="text-end">
+                                        <strong class="text-success">
+                                            @item.ChiPhi.ToString("N0") đ
+                                        </strong>
+                                    </td>
+                                </tr>
+                                stt++;
+                            }
+                        }
+                        else
+                        {
+                            <tr>
+                                <td colspan="7" class="text-center py-5">
+                                    <i class="fas fa-inbox fa-3x text-muted mb-3"></i>
+                                    <p class="text-muted mb-0">Chưa có lịch sử bảo trì nào</p>
+                                </td>
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- Thống kê -->
+            @if (Model != null && Model.Any())
+            {
+                <div class="row mt-4">
+                    <div class="col-md-6">
+                        <div class="alert alert-info mb-0">
+                            <i class="fas fa-info-circle"></i>
+                            <strong>Tổng số bản ghi:</strong> @Model.Count()
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="alert alert-success mb-0">
+                            <i class="fas fa-coins"></i>
+                            <strong>Tổng chi phí:</strong> @Model.Sum(x => x.ChiPhi).ToString("N0") đ
+                        </div>
+                    </div>
+                </div>
+            }
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" />
+
+    <script>
+        // Kích hoạt tooltip cho nội dung dài
+        document.addEventListener('DOMContentLoaded', function() {
+            var tooltipTriggerList = [].slice.call(document.querySelectorAll('[data-bs-toggle="tooltip"]'));
+            var tooltipList = tooltipTriggerList.map(function (tooltipTriggerEl) {
+                return new bootstrap.Tooltip(tooltipTriggerEl);
+            });
+        });
+    </script>
+}

@@ -1,0 +1,54 @@
+﻿@model SanPhamDTO
+@{
+    Layout = "_AdminLayout";
+    ViewData["Title"] = "UpdateSanPham";
+}
+
+<div style="width:50%">
+    <h2> Update San pham </h2>
+    <a asp-action="Index" asp-controller="SanPham" class="btn btn-primary">Back</a>
+    <form asp-action="UpdateSanPham" asp-controller="SanPham" method="post" enctype="multipart/form-data">
+        <input type="hidden" asp-for="Id" />
+        <input type="hidden" asp-for="Image" />
+
+        <div class="my-2">
+            <label>San pham*</label>
+            <input type="text" class="form-control" asp-for="TenSanPham" />
+            <span asp-validation-for="TenSanPham" class="text-danger"></span>
+        </div>
+
+        <div class="my-2">
+            <label>Mo ta*</label>
+            <input type="text" class="form-control" asp-for="Mota" />
+            <span asp-validation-for="Mota" class="text-danger"></span>
+        </div>
+
+        <div class="my-2">
+            <label>Thuong hieu*</label>
+            <select class="form-control" asp-for="ThuongHieuId" asp-items="Model.ThuongHieuList">
+                <option value="">Select Genre</option>
+            </select>
+            <span asp-validation-for="ThuongHieuId" class="text-danger"></span>
+        </div>
+
+        <div class="my-2">
+            <label>Price*</label>
+            <input type="number" class="form-control" asp-for="Price" />
+            <span asp-validation-for="Price" class="text-danger"></span>
+        </div>
+
+        <div class="my-2">
+            <label>Image</label>
+            @if (!string.IsNullOrEmpty(Model.Image))
+            {
+                <img src="/images/@Model.Image" style="width:100px;height:80px" />
+            }
+            <input type="file" class="form-control" asp-for="ImageFile" />
+        </div>
+
+        <div class="my-2">
+            <button type="submit" class="btn btn-info">Update</button>
+        </div>
+    </form>
+</div>
+

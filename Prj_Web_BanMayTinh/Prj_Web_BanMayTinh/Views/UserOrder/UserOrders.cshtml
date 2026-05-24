@@ -1,0 +1,76 @@
+﻿@model IEnumerable<DonHang>
+@{
+}
+<div style="width:100%" class="mt-2">
+    <a href="/Identity/Account/Manage" class="btn btn-primary my-2">Back</a>
+
+    <h4>My Orders</h4>
+    @if (Model != null && Model.Count() > 0)
+    {
+        <table class="table table-striped">
+            <tr>
+                <th>OrderDate</th>
+                <th>OrderStatus</th>
+            </tr>
+            @foreach (var order in Model)
+            {
+                <tr>
+                    <td>@order.NgayTaoDonHang.ToString("dd-MM-yyyy")</td>
+                    <td>@order.TrangThaiDonHang.TenTrangThaiDonHang</td>
+                </tr>
+                @if (order.ChiTietDonHangs != null && order.ChiTietDonHangs.Count > 0)
+                {
+                    <tr>
+                        <td>
+                            <table class="table table-striped">
+                                <tr>
+                                    <td>
+                                        Total:
+                                    </td>
+                                    <td>
+                                        @(order.ChiTietDonHangs.Select(item => item.SanPham.Gia * item.SoLuong).Sum())
+
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <th>San pham</th>
+                                    <th>Image</th>
+                                    <th>Thuong hieu</th>
+                                    <th>Mo ta</th>
+                                    <th>Gia</th>
+                                    <th>Tong tien</th>
+                                </tr>
+                                @foreach (var item in order.ChiTietDonHangs)
+                                {
+                                    <tr>
+                                        <td>@item.SanPham.TenSanPham</td>
+                                        <td>
+                                            @if (string.IsNullOrEmpty(item.SanPham.HinhAnh))
+                                            {
+                                                <img src="/images/NoImage.png" style="width:80px;height:100px" />
+                                            }
+                                            else
+                                            {
+                                                <img src="/images/@item.SanPham.HinhAnh" style="width:80px;height:100px" />
+                                            }
+                                        </td>
+                                        <td>@item.SanPham.ThuongHieu.TenThuongHieu</td>
+                                        <td>@item.SanPham.MoTa</td>
+                                        <td>@item.SanPham.Gia X @item.SoLuong</td>
+                                        <td> @(item.SanPham.Gia * item.SoLuong) </td>
+                                    </tr>
+                                }
+                            </table>
+                        </td>
+                    </tr>
+                }
+            }
+        </table>
+
+    }
+    else
+    {
+        <h5>No orders</h5>
+    }
+</div>
+

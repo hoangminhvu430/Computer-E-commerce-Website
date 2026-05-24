@@ -1,0 +1,34 @@
+﻿@model Prj_Web_BanMayTinh.Models.ChiTietSanPham
+@{
+    ViewData["Title"] = "Details";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<h2>@Model.SanPham.TenSanPham</h2>
+
+<div>
+    <img src="@(string.IsNullOrEmpty(Model.SanPham.HinhAnh) ? "/images/NoImage.png" : Model.SanPham.HinhAnh)"
+         alt="@Model.SanPham.TenSanPham"
+         style="max-width:300px;" />
+</div>
+
+<div>
+    <p><strong>Giá:</strong> @Model.SanPham.Gia.ToString("N0") VNĐ</p>
+    <p><strong>CPU:</strong> @Model.CPU</p>
+    <p><strong>RAM:</strong> @Model.RAM</p>
+    <p><strong>Ổ cứng:</strong> @Model.OCung</p>
+    <p><strong>Card đồ họa:</strong> @Model.CardDoHoa</p>
+    <p><strong>Màn hình:</strong> @Model.ManHinh</p>
+    <p><strong>Hệ điều hành:</strong> @Model.HeDieuHanh</p>
+    <p><strong>Cổng kết nối:</strong> @Model.CongKetNoi</p>
+    <p><strong>Pin:</strong> @Model.Pin</p>
+    <p><strong>Mô tả thêm:</strong> @Model.MoTaThem</p>
+</div>
+
+<!-- Form Thêm vào giỏ hàng -->
+<form asp-controller="GioHang" asp-action="AddItem" method="get">
+    <input type="hidden" name="sanphamId" value="@Model.SanPham.MaSanPham" />
+    <input type="hidden" name="qty" value="1" />
+    <input type="hidden" name="redirect" value="1" />
+    <button type="submit" class="btn btn-primary mt-3">Thêm vào giỏ hàng</button>
+</form>

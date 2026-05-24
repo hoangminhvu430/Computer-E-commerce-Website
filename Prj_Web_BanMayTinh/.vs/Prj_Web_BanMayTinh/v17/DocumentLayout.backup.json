@@ -1,0 +1,1850 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|d:\\web\\nhom4_web_banmaytinh\\prj_web_banmaytinh\\prj_web_banmaytinh\\views\\chitietsanpham\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|solutionrelative:prj_web_banmaytinh\\views\\chitietsanpham\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|d:\\web\\nhom4_web_banmaytinh\\prj_web_banmaytinh\\prj_web_banmaytinh\\views\\chitietsanpham\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|solutionrelative:prj_web_banmaytinh\\views\\chitietsanpham\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|d:\\web\\nhom4_web_banmaytinh\\prj_web_banmaytinh\\prj_web_banmaytinh\\views\\chitietsanpham\\add.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|solutionrelative:prj_web_banmaytinh\\views\\chitietsanpham\\add.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|d:\\web\\nhom4_web_banmaytinh\\prj_web_banmaytinh\\prj_web_banmaytinh\\views\\chitietsanpham\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|solutionrelative:prj_web_banmaytinh\\views\\chitietsanpham\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|d:\\web\\nhom4_web_banmaytinh\\prj_web_banmaytinh\\prj_web_banmaytinh\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|solutionrelative:prj_web_banmaytinh\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|d:\\web\\nhom4_web_banmaytinh\\prj_web_banmaytinh\\prj_web_banmaytinh\\views\\shared\\_adminlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|solutionrelative:prj_web_banmaytinh\\views\\shared\\_adminlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|d:\\web\\nhom4_web_banmaytinh\\prj_web_banmaytinh\\prj_web_banmaytinh\\repositories\\stockrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|solutionrelative:prj_web_banmaytinh\\repositories\\stockrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|d:\\web\\nhom4_web_banmaytinh\\prj_web_banmaytinh\\prj_web_banmaytinh\\controllers\\stockcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|solutionrelative:prj_web_banmaytinh\\controllers\\stockcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|d:\\web\\nhom4_web_banmaytinh\\prj_web_banmaytinh\\prj_web_banmaytinh\\views\\stock\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|solutionrelative:prj_web_banmaytinh\\views\\stock\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|d:\\web\\nhom4_web_banmaytinh\\prj_web_banmaytinh\\prj_web_banmaytinh\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|solutionrelative:prj_web_banmaytinh\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|d:\\web\\nhom4_web_banmaytinh\\prj_web_banmaytinh\\prj_web_banmaytinh\\repositories\\homerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|solutionrelative:prj_web_banmaytinh\\repositories\\homerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|d:\\web\\nhom4_web_banmaytinh\\prj_web_banmaytinh\\prj_web_banmaytinh\\views\\adminoperations\\updateorderstatus.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|solutionrelative:prj_web_banmaytinh\\views\\adminoperations\\updateorderstatus.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|d:\\web\\nhom4_web_banmaytinh\\prj_web_banmaytinh\\prj_web_banmaytinh\\views\\adminoperations\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|solutionrelative:prj_web_banmaytinh\\views\\adminoperations\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|d:\\web\\nhom4_web_banmaytinh\\prj_web_banmaytinh\\prj_web_banmaytinh\\views\\adminoperations\\allorders.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|solutionrelative:prj_web_banmaytinh\\views\\adminoperations\\allorders.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|d:\\web\\nhom4_web_banmaytinh\\prj_web_banmaytinh\\prj_web_banmaytinh\\views\\adminoperations\\_orderdetailmodal.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|solutionrelative:prj_web_banmaytinh\\views\\adminoperations\\_orderdetailmodal.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|d:\\web\\nhom4_web_banmaytinh\\prj_web_banmaytinh\\prj_web_banmaytinh\\repositories\\userorderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|solutionrelative:prj_web_banmaytinh\\repositories\\userorderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|d:\\web\\nhom4_web_banmaytinh\\prj_web_banmaytinh\\prj_web_banmaytinh\\controllers\\userordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|solutionrelative:prj_web_banmaytinh\\controllers\\userordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|d:\\web\\nhom4_web_banmaytinh\\prj_web_banmaytinh\\prj_web_banmaytinh\\controllers\\adminoperationscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|solutionrelative:prj_web_banmaytinh\\controllers\\adminoperationscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|d:\\web\\nhom4_web_banmaytinh\\prj_web_banmaytinh\\prj_web_banmaytinh\\models\\trangthaidonhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|solutionrelative:prj_web_banmaytinh\\models\\trangthaidonhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|d:\\web\\nhom4_web_banmaytinh\\prj_web_banmaytinh\\prj_web_banmaytinh\\areas\\identity\\pages\\account\\manage\\_managenav.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|solutionrelative:prj_web_banmaytinh\\areas\\identity\\pages\\account\\manage\\_managenav.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|d:\\web\\nhom4_web_banmaytinh\\prj_web_banmaytinh\\prj_web_banmaytinh\\areas\\identity\\pages\\account\\manage\\managenavpages.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|solutionrelative:prj_web_banmaytinh\\areas\\identity\\pages\\account\\manage\\managenavpages.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|d:\\web\\nhom4_web_banmaytinh\\prj_web_banmaytinh\\prj_web_banmaytinh\\models\\dtos\\orderdetailmodaldto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|solutionrelative:prj_web_banmaytinh\\models\\dtos\\orderdetailmodaldto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|d:\\web\\nhom4_web_banmaytinh\\prj_web_banmaytinh\\prj_web_banmaytinh\\views\\giohang\\checkout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|solutionrelative:prj_web_banmaytinh\\views\\giohang\\checkout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|d:\\web\\nhom4_web_banmaytinh\\prj_web_banmaytinh\\prj_web_banmaytinh\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|solutionrelative:prj_web_banmaytinh\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|d:\\web\\nhom4_web_banmaytinh\\prj_web_banmaytinh\\prj_web_banmaytinh\\views\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|solutionrelative:prj_web_banmaytinh\\views\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|d:\\web\\nhom4_web_banmaytinh\\prj_web_banmaytinh\\prj_web_banmaytinh\\models\\giohang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|solutionrelative:prj_web_banmaytinh\\models\\giohang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|d:\\web\\nhom4_web_banmaytinh\\prj_web_banmaytinh\\prj_web_banmaytinh\\repositories\\giohangrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|solutionrelative:prj_web_banmaytinh\\repositories\\giohangrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|d:\\web\\nhom4_web_banmaytinh\\prj_web_banmaytinh\\prj_web_banmaytinh\\controllers\\giohangcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|solutionrelative:prj_web_banmaytinh\\controllers\\giohangcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|d:\\web\\nhom4_web_banmaytinh\\prj_web_banmaytinh\\prj_web_banmaytinh\\data\\dataseed.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|solutionrelative:prj_web_banmaytinh\\data\\dataseed.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|d:\\web\\nhom4_web_banmaytinh\\prj_web_banmaytinh\\prj_web_banmaytinh\\views\\giohang\\getusercart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|solutionrelative:prj_web_banmaytinh\\views\\giohang\\getusercart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|d:\\web\\nhom4_web_banmaytinh\\prj_web_banmaytinh\\prj_web_banmaytinh\\views\\giohang\\ordersuccess.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|solutionrelative:prj_web_banmaytinh\\views\\giohang\\ordersuccess.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|d:\\web\\nhom4_web_banmaytinh\\prj_web_banmaytinh\\prj_web_banmaytinh\\views\\giohang\\orderfailure.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|solutionrelative:prj_web_banmaytinh\\views\\giohang\\orderfailure.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|d:\\web\\nhom4_web_banmaytinh\\prj_web_banmaytinh\\prj_web_banmaytinh\\repositories\\igiohangrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|solutionrelative:prj_web_banmaytinh\\repositories\\igiohangrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|d:\\web\\nhom4_web_banmaytinh\\prj_web_banmaytinh\\prj_web_banmaytinh\\models\\sanpham.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|solutionrelative:prj_web_banmaytinh\\models\\sanpham.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|d:\\web\\nhom4_web_banmaytinh\\prj_web_banmaytinh\\prj_web_banmaytinh\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|solutionrelative:prj_web_banmaytinh\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|d:\\web\\nhom4_web_banmaytinh\\prj_web_banmaytinh\\prj_web_banmaytinh\\models\\dtos\\sanphamdisplaymodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|solutionrelative:prj_web_banmaytinh\\models\\dtos\\sanphamdisplaymodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|d:\\web\\nhom4_web_banmaytinh\\prj_web_banmaytinh\\prj_web_banmaytinh\\models\\dtos\\sanphamdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|solutionrelative:prj_web_banmaytinh\\models\\dtos\\sanphamdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|d:\\web\\nhom4_web_banmaytinh\\prj_web_banmaytinh\\prj_web_banmaytinh\\globalusings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|solutionrelative:prj_web_banmaytinh\\globalusings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|d:\\web\\nhom4_web_banmaytinh\\prj_web_banmaytinh\\prj_web_banmaytinh\\models\\dtos\\stockdisplaymodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|solutionrelative:prj_web_banmaytinh\\models\\dtos\\stockdisplaymodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|d:\\web\\nhom4_web_banmaytinh\\prj_web_banmaytinh\\prj_web_banmaytinh\\repositories\\thuonghieurepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|solutionrelative:prj_web_banmaytinh\\repositories\\thuonghieurepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|d:\\web\\nhom4_web_banmaytinh\\prj_web_banmaytinh\\prj_web_banmaytinh\\controllers\\chitietsanphamcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|solutionrelative:prj_web_banmaytinh\\controllers\\chitietsanphamcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|d:\\web\\nhom4_web_banmaytinh\\prj_web_banmaytinh\\prj_web_banmaytinh\\controllers\\dangkybaotricontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|solutionrelative:prj_web_banmaytinh\\controllers\\dangkybaotricontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|d:\\web\\nhom4_web_banmaytinh\\prj_web_banmaytinh\\prj_web_banmaytinh\\controllers\\lichsubaotricontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|solutionrelative:prj_web_banmaytinh\\controllers\\lichsubaotricontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|d:\\web\\nhom4_web_banmaytinh\\prj_web_banmaytinh\\prj_web_banmaytinh\\controllers\\thuonghieucontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|solutionrelative:prj_web_banmaytinh\\controllers\\thuonghieucontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|d:\\web\\nhom4_web_banmaytinh\\prj_web_banmaytinh\\prj_web_banmaytinh\\models\\chitietsanpham.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|solutionrelative:prj_web_banmaytinh\\models\\chitietsanpham.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|d:\\web\\nhom4_web_banmaytinh\\prj_web_banmaytinh\\prj_web_banmaytinh\\repositories\\chitietsanphamrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|solutionrelative:prj_web_banmaytinh\\repositories\\chitietsanphamrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|d:\\web\\nhom4_web_banmaytinh\\prj_web_banmaytinh\\prj_web_banmaytinh\\controllers\\sanphamcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|solutionrelative:prj_web_banmaytinh\\controllers\\sanphamcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|d:\\web\\nhom4_web_banmaytinh\\prj_web_banmaytinh\\prj_web_banmaytinh\\models\\dtos\\topnsoldsanphammodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|solutionrelative:prj_web_banmaytinh\\models\\dtos\\topnsoldsanphammodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|d:\\web\\nhom4_web_banmaytinh\\prj_web_banmaytinh\\prj_web_banmaytinh\\models\\dtos\\thuonghieudto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|solutionrelative:prj_web_banmaytinh\\models\\dtos\\thuonghieudto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|d:\\web\\nhom4_web_banmaytinh\\prj_web_banmaytinh\\prj_web_banmaytinh\\models\\dangkybaotri.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|solutionrelative:prj_web_banmaytinh\\models\\dangkybaotri.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|d:\\web\\nhom4_web_banmaytinh\\prj_web_banmaytinh\\prj_web_banmaytinh\\areas\\identity\\pages\\account\\register.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|solutionrelative:prj_web_banmaytinh\\areas\\identity\\pages\\account\\register.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|d:\\web\\nhom4_web_banmaytinh\\prj_web_banmaytinh\\prj_web_banmaytinh\\areas\\identity\\pages\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|solutionrelative:prj_web_banmaytinh\\areas\\identity\\pages\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|d:\\web\\nhom4_web_banmaytinh\\prj_web_banmaytinh\\prj_web_banmaytinh\\shared\\fileservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|solutionrelative:prj_web_banmaytinh\\shared\\fileservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|d:\\web\\nhom4_web_banmaytinh\\prj_web_banmaytinh\\prj_web_banmaytinh\\constans\\phanquyen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|solutionrelative:prj_web_banmaytinh\\constans\\phanquyen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|d:\\web\\nhom4_web_banmaytinh\\prj_web_banmaytinh\\prj_web_banmaytinh\\constans\\paymentmethods.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|solutionrelative:prj_web_banmaytinh\\constans\\paymentmethods.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|d:\\web\\nhom4_web_banmaytinh\\prj_web_banmaytinh\\prj_web_banmaytinh\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|solutionrelative:prj_web_banmaytinh\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|d:\\web\\nhom4_web_banmaytinh\\prj_web_banmaytinh\\prj_web_banmaytinh\\areas\\identity\\pages\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|solutionrelative:prj_web_banmaytinh\\areas\\identity\\pages\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|d:\\web\\nhom4_web_banmaytinh\\prj_web_banmaytinh\\prj_web_banmaytinh\\areas\\identity\\pages\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|solutionrelative:prj_web_banmaytinh\\areas\\identity\\pages\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|d:\\web\\nhom4_web_banmaytinh\\prj_web_banmaytinh\\prj_web_banmaytinh\\areas\\identity\\pages\\account\\logout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|solutionrelative:prj_web_banmaytinh\\areas\\identity\\pages\\account\\logout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|d:\\web\\nhom4_web_banmaytinh\\prj_web_banmaytinh\\prj_web_banmaytinh\\repositories\\ihomerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|solutionrelative:prj_web_banmaytinh\\repositories\\ihomerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|d:\\web\\nhom4_web_banmaytinh\\prj_web_banmaytinh\\prj_web_banmaytinh\\models\\lichsubaotri.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|solutionrelative:prj_web_banmaytinh\\models\\lichsubaotri.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|d:\\web\\nhom4_web_banmaytinh\\prj_web_banmaytinh\\prj_web_banmaytinh\\models\\chitietdonhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|solutionrelative:prj_web_banmaytinh\\models\\chitietdonhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|d:\\web\\nhom4_web_banmaytinh\\prj_web_banmaytinh\\prj_web_banmaytinh\\models\\chitietgiohang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|solutionrelative:prj_web_banmaytinh\\models\\chitietgiohang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|d:\\web\\nhom4_web_banmaytinh\\prj_web_banmaytinh\\prj_web_banmaytinh\\models\\goibaotri.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|solutionrelative:prj_web_banmaytinh\\models\\goibaotri.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|d:\\web\\nhom4_web_banmaytinh\\prj_web_banmaytinh\\prj_web_banmaytinh\\models\\donhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|solutionrelative:prj_web_banmaytinh\\models\\donhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|d:\\web\\nhom4_web_banmaytinh\\prj_web_banmaytinh\\prj_web_banmaytinh\\models\\hangton.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|solutionrelative:prj_web_banmaytinh\\models\\hangton.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|d:\\web\\nhom4_web_banmaytinh\\prj_web_banmaytinh\\prj_web_banmaytinh\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|solutionrelative:prj_web_banmaytinh\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|d:\\web\\nhom4_web_banmaytinh\\prj_web_banmaytinh\\prj_web_banmaytinh\\views\\sanpham\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|solutionrelative:prj_web_banmaytinh\\views\\sanpham\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|d:\\web\\nhom4_web_banmaytinh\\prj_web_banmaytinh\\prj_web_banmaytinh\\views\\lichsubaotri\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|solutionrelative:prj_web_banmaytinh\\views\\lichsubaotri\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|d:\\web\\nhom4_web_banmaytinh\\prj_web_banmaytinh\\prj_web_banmaytinh\\models\\dtos\\stockdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|solutionrelative:prj_web_banmaytinh\\models\\dtos\\stockdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|d:\\web\\nhom4_web_banmaytinh\\prj_web_banmaytinh\\prj_web_banmaytinh\\models\\dtos\\updateorderstatusmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|solutionrelative:prj_web_banmaytinh\\models\\dtos\\updateorderstatusmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|d:\\web\\nhom4_web_banmaytinh\\prj_web_banmaytinh\\prj_web_banmaytinh\\models\\thuonghieu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|solutionrelative:prj_web_banmaytinh\\models\\thuonghieu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|d:\\web\\nhom4_web_banmaytinh\\prj_web_banmaytinh\\prj_web_banmaytinh\\views\\sanpham\\addsanpham.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|solutionrelative:prj_web_banmaytinh\\views\\sanpham\\addsanpham.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|d:\\web\\nhom4_web_banmaytinh\\prj_web_banmaytinh\\prj_web_banmaytinh\\repositories\\lichsubaotrirepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|solutionrelative:prj_web_banmaytinh\\repositories\\lichsubaotrirepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|d:\\web\\nhom4_web_banmaytinh\\prj_web_banmaytinh\\prj_web_banmaytinh\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|solutionrelative:prj_web_banmaytinh\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|d:\\web\\nhom4_web_banmaytinh\\prj_web_banmaytinh\\prj_web_banmaytinh\\views\\dangkybaotri\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|solutionrelative:prj_web_banmaytinh\\views\\dangkybaotri\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|d:\\web\\nhom4_web_banmaytinh\\prj_web_banmaytinh\\prj_web_banmaytinh\\controllers\\goibaotricontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|solutionrelative:prj_web_banmaytinh\\controllers\\goibaotricontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|d:\\web\\nhom4_web_banmaytinh\\prj_web_banmaytinh\\prj_web_banmaytinh\\views\\dangkybaotri\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|solutionrelative:prj_web_banmaytinh\\views\\dangkybaotri\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|d:\\web\\nhom4_web_banmaytinh\\prj_web_banmaytinh\\prj_web_banmaytinh\\repositories\\dangkybaotrirepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|solutionrelative:prj_web_banmaytinh\\repositories\\dangkybaotrirepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|d:\\web\\nhom4_web_banmaytinh\\prj_web_banmaytinh\\prj_web_banmaytinh\\views\\shared\\_authlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|solutionrelative:prj_web_banmaytinh\\views\\shared\\_authlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|d:\\web\\nhom4_web_banmaytinh\\prj_web_banmaytinh\\prj_web_banmaytinh\\views\\dangkybaotri\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|solutionrelative:prj_web_banmaytinh\\views\\dangkybaotri\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|d:\\web\\nhom4_web_banmaytinh\\prj_web_banmaytinh\\prj_web_banmaytinh\\repositories\\iuserorderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|solutionrelative:prj_web_banmaytinh\\repositories\\iuserorderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Migrations\\20251117012309_createDB.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Prj_Web_BanMayTinh\\Migrations\\20251117012309_createDB.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|d:\\web\\nhom4_web_banmaytinh\\prj_web_banmaytinh\\prj_web_banmaytinh\\views\\goibaotri\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|solutionrelative:prj_web_banmaytinh\\views\\goibaotri\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|d:\\web\\nhom4_web_banmaytinh\\prj_web_banmaytinh\\prj_web_banmaytinh\\views\\goibaotri\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|solutionrelative:prj_web_banmaytinh\\views\\goibaotri\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|d:\\web\\nhom4_web_banmaytinh\\prj_web_banmaytinh\\prj_web_banmaytinh\\views\\goibaotri\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|solutionrelative:prj_web_banmaytinh\\views\\goibaotri\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|d:\\web\\nhom4_web_banmaytinh\\prj_web_banmaytinh\\prj_web_banmaytinh\\views\\goibaotri\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|solutionrelative:prj_web_banmaytinh\\views\\goibaotri\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|d:\\web\\nhom4_web_banmaytinh\\prj_web_banmaytinh\\prj_web_banmaytinh\\views\\thuonghieu\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|solutionrelative:prj_web_banmaytinh\\views\\thuonghieu\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|d:\\web\\nhom4_web_banmaytinh\\prj_web_banmaytinh\\prj_web_banmaytinh\\repositories\\sanphamrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|solutionrelative:prj_web_banmaytinh\\repositories\\sanphamrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|d:\\web\\nhom4_web_banmaytinh\\prj_web_banmaytinh\\prj_web_banmaytinh\\repositories\\goibaotrirepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|solutionrelative:prj_web_banmaytinh\\repositories\\goibaotrirepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Migrations\\20251116042613_addNewTable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Prj_Web_BanMayTinh\\Migrations\\20251116042613_addNewTable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Migrations\\20251116042023_addNewTable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Prj_Web_BanMayTinh\\Migrations\\20251116042023_addNewTable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|d:\\web\\nhom4_web_banmaytinh\\prj_web_banmaytinh\\prj_web_banmaytinh\\views\\userorder\\userorders.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|solutionrelative:prj_web_banmaytinh\\views\\userorder\\userorders.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|d:\\web\\nhom4_web_banmaytinh\\prj_web_banmaytinh\\prj_web_banmaytinh\\controllers\\reportscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|solutionrelative:prj_web_banmaytinh\\controllers\\reportscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\C2\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Migrations\\20251106035622_addChiTietSP.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\C2\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Migrations\\20251106034439_addChiTietSP.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|d:\\web\\nhom4_web_banmaytinh\\prj_web_banmaytinh\\prj_web_banmaytinh\\views\\sanpham\\updatesanpham.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|solutionrelative:prj_web_banmaytinh\\views\\sanpham\\updatesanpham.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|d:\\web\\nhom4_web_banmaytinh\\prj_web_banmaytinh\\prj_web_banmaytinh\\views\\reports\\topfivesellingsanphams.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|solutionrelative:prj_web_banmaytinh\\views\\reports\\topfivesellingsanphams.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|d:\\web\\nhom4_web_banmaytinh\\prj_web_banmaytinh\\prj_web_banmaytinh\\repositories\\reportrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|solutionrelative:prj_web_banmaytinh\\repositories\\reportrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|d:\\web\\nhom4_web_banmaytinh\\prj_web_banmaytinh\\prj_web_banmaytinh\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|solutionrelative:prj_web_banmaytinh\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|d:\\web\\nhom4_web_banmaytinh\\prj_web_banmaytinh\\prj_web_banmaytinh\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|solutionrelative:prj_web_banmaytinh\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|d:\\web\\nhom4_web_banmaytinh\\prj_web_banmaytinh\\prj_web_banmaytinh\\views\\thuonghieu\\updatethuonghieu.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|solutionrelative:prj_web_banmaytinh\\views\\thuonghieu\\updatethuonghieu.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|d:\\web\\nhom4_web_banmaytinh\\prj_web_banmaytinh\\prj_web_banmaytinh\\views\\thuonghieu\\addthuonghieu.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|solutionrelative:prj_web_banmaytinh\\views\\thuonghieu\\addthuonghieu.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|d:\\web\\nhom4_web_banmaytinh\\prj_web_banmaytinh\\prj_web_banmaytinh\\views\\stock\\managestock.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|solutionrelative:prj_web_banmaytinh\\views\\stock\\managestock.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|d:\\web\\nhom4_web_banmaytinh\\prj_web_banmaytinh\\prj_web_banmaytinh\\views\\shared\\_adminlayout.cshtml.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|solutionrelative:prj_web_banmaytinh\\views\\shared\\_adminlayout.cshtml.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Migrations\\20251102020830_createDB.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\CAD\\ASP_PRJ\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Migrations\\20251030230200_createDB.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|d:\\web\\nhom4_web_banmaytinh\\prj_web_banmaytinh\\prj_web_banmaytinh\\models\\dtos\\thanhtoanmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|solutionrelative:prj_web_banmaytinh\\models\\dtos\\thanhtoanmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\CAD\\ASP_PRJ\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Data\\Migrations\\20251030222658_init2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|d:\\web\\nhom4_web_banmaytinh\\prj_web_banmaytinh\\prj_web_banmaytinh\\views\\shared\\_notifications.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|solutionrelative:prj_web_banmaytinh\\views\\shared\\_notifications.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\CAD\\ASP_PRJ\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Data\\Migrations\\20251030180445_mig3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\CAD\\ASP_PRJ\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Data\\Migrations\\20251030180401_mig2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|d:\\web\\nhom4_web_banmaytinh\\prj_web_banmaytinh\\prj_web_banmaytinh\\views\\shared\\_layout.cshtml.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|solutionrelative:prj_web_banmaytinh\\views\\shared\\_layout.cshtml.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\CAD\\ASP_PRJ\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Data\\Migrations\\20251027162418_add-quantity-to-sanpham.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|d:\\web\\nhom4_web_banmaytinh\\prj_web_banmaytinh\\prj_web_banmaytinh\\scaffoldingreadme.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{8265B669-8A5C-4A74-BD3D-1E9C5EB0C3A6}|Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh.csproj|solutionrelative:prj_web_banmaytinh\\scaffoldingreadme.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 10,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "HomeRepository.cs",
+              "DocumentMoniker": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Repositories\\HomeRepository.cs",
+              "RelativeDocumentMoniker": "Prj_Web_BanMayTinh\\Repositories\\HomeRepository.cs",
+              "ToolTip": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Repositories\\HomeRepository.cs",
+              "RelativeToolTip": "Prj_Web_BanMayTinh\\Repositories\\HomeRepository.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAC0AAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T15:57:13.33Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Prj_Web_BanMayTinh\\Views\\Home\\Index.cshtml",
+              "ToolTip": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Prj_Web_BanMayTinh\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAKIAAAAAAAAAAAAAAMQAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-26T16:32:41.889Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Views\\Stock\\Index.cshtml",
+              "RelativeDocumentMoniker": "Prj_Web_BanMayTinh\\Views\\Stock\\Index.cshtml",
+              "ToolTip": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Views\\Stock\\Index.cshtml",
+              "RelativeToolTip": "Prj_Web_BanMayTinh\\Views\\Stock\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-30T20:48:01.017Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "StockRepository.cs",
+              "DocumentMoniker": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Repositories\\StockRepository.cs",
+              "RelativeDocumentMoniker": "Prj_Web_BanMayTinh\\Repositories\\StockRepository.cs",
+              "ToolTip": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Repositories\\StockRepository.cs",
+              "RelativeToolTip": "Prj_Web_BanMayTinh\\Repositories\\StockRepository.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAQwFUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T20:40:15.111Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "StockController.cs",
+              "DocumentMoniker": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Controllers\\StockController.cs",
+              "RelativeDocumentMoniker": "Prj_Web_BanMayTinh\\Controllers\\StockController.cs",
+              "ToolTip": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Controllers\\StockController.cs",
+              "RelativeToolTip": "Prj_Web_BanMayTinh\\Controllers\\StockController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAACIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T20:45:46.089Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Program.cs",
+              "RelativeDocumentMoniker": "Prj_Web_BanMayTinh\\Program.cs",
+              "ToolTip": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Program.cs",
+              "RelativeToolTip": "Prj_Web_BanMayTinh\\Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T15:49:32.484Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Views\\ChiTietSanPham\\Details.cshtml",
+              "RelativeDocumentMoniker": "Prj_Web_BanMayTinh\\Views\\ChiTietSanPham\\Details.cshtml",
+              "ToolTip": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Views\\ChiTietSanPham\\Details.cshtml",
+              "RelativeToolTip": "Prj_Web_BanMayTinh\\Views\\ChiTietSanPham\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-06T05:11:04.622Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Add.cshtml",
+              "DocumentMoniker": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Views\\ChiTietSanPham\\Add.cshtml",
+              "RelativeDocumentMoniker": "Prj_Web_BanMayTinh\\Views\\ChiTietSanPham\\Add.cshtml",
+              "ToolTip": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Views\\ChiTietSanPham\\Add.cshtml",
+              "RelativeToolTip": "Prj_Web_BanMayTinh\\Views\\ChiTietSanPham\\Add.cshtml",
+              "ViewState": "AgIAABQAAAAAAAAAAAAiwDoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-06T08:29:27.51Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Views\\ChiTietSanPham\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Prj_Web_BanMayTinh\\Views\\ChiTietSanPham\\Edit.cshtml",
+              "ToolTip": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Views\\ChiTietSanPham\\Edit.cshtml",
+              "RelativeToolTip": "Prj_Web_BanMayTinh\\Views\\ChiTietSanPham\\Edit.cshtml",
+              "ViewState": "AgIAACQAAAAAAAAAAAAmwDQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-06T08:43:55.968Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Views\\ChiTietSanPham\\Index.cshtml",
+              "RelativeDocumentMoniker": "Prj_Web_BanMayTinh\\Views\\ChiTietSanPham\\Index.cshtml",
+              "ToolTip": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Views\\ChiTietSanPham\\Index.cshtml",
+              "RelativeToolTip": "Prj_Web_BanMayTinh\\Views\\ChiTietSanPham\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-06T04:22:30.77Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "_AdminLayout.cshtml",
+              "DocumentMoniker": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Views\\Shared\\_AdminLayout.cshtml",
+              "RelativeDocumentMoniker": "Prj_Web_BanMayTinh\\Views\\Shared\\_AdminLayout.cshtml",
+              "ToolTip": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Views\\Shared\\_AdminLayout.cshtml",
+              "RelativeToolTip": "Prj_Web_BanMayTinh\\Views\\Shared\\_AdminLayout.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABYAAABSAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-12T22:59:38.884Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "UpdateOrderStatus.cshtml",
+              "DocumentMoniker": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Views\\AdminOperations\\UpdateOrderStatus.cshtml",
+              "RelativeDocumentMoniker": "Prj_Web_BanMayTinh\\Views\\AdminOperations\\UpdateOrderStatus.cshtml",
+              "ToolTip": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Views\\AdminOperations\\UpdateOrderStatus.cshtml",
+              "RelativeToolTip": "Prj_Web_BanMayTinh\\Views\\AdminOperations\\UpdateOrderStatus.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-30T20:26:02.316Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Dashboard.cshtml",
+              "DocumentMoniker": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Views\\AdminOperations\\Dashboard.cshtml",
+              "RelativeDocumentMoniker": "Prj_Web_BanMayTinh\\Views\\AdminOperations\\Dashboard.cshtml",
+              "ToolTip": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Views\\AdminOperations\\Dashboard.cshtml",
+              "RelativeToolTip": "Prj_Web_BanMayTinh\\Views\\AdminOperations\\Dashboard.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-02T13:54:34.645Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "AllOrders.cshtml",
+              "DocumentMoniker": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Views\\AdminOperations\\AllOrders.cshtml",
+              "RelativeDocumentMoniker": "Prj_Web_BanMayTinh\\Views\\AdminOperations\\AllOrders.cshtml",
+              "ToolTip": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Views\\AdminOperations\\AllOrders.cshtml",
+              "RelativeToolTip": "Prj_Web_BanMayTinh\\Views\\AdminOperations\\AllOrders.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAC8AAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-30T20:03:10.695Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "_OrderDetailModal.cshtml",
+              "DocumentMoniker": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Views\\AdminOperations\\_OrderDetailModal.cshtml",
+              "RelativeDocumentMoniker": "Prj_Web_BanMayTinh\\Views\\AdminOperations\\_OrderDetailModal.cshtml",
+              "ToolTip": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Views\\AdminOperations\\_OrderDetailModal.cshtml",
+              "RelativeToolTip": "Prj_Web_BanMayTinh\\Views\\AdminOperations\\_OrderDetailModal.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-30T20:17:41.619Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "UserOrderController.cs",
+              "DocumentMoniker": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Controllers\\UserOrderController.cs",
+              "RelativeDocumentMoniker": "Prj_Web_BanMayTinh\\Controllers\\UserOrderController.cs",
+              "ToolTip": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Controllers\\UserOrderController.cs",
+              "RelativeToolTip": "Prj_Web_BanMayTinh\\Controllers\\UserOrderController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T19:02:38.806Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "UserOrderRepository.cs",
+              "DocumentMoniker": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Repositories\\UserOrderRepository.cs",
+              "RelativeDocumentMoniker": "Prj_Web_BanMayTinh\\Repositories\\UserOrderRepository.cs",
+              "ToolTip": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Repositories\\UserOrderRepository.cs",
+              "RelativeToolTip": "Prj_Web_BanMayTinh\\Repositories\\UserOrderRepository.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAQwFMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T18:45:18.374Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "AdminOperationsController.cs",
+              "DocumentMoniker": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Controllers\\AdminOperationsController.cs",
+              "RelativeDocumentMoniker": "Prj_Web_BanMayTinh\\Controllers\\AdminOperationsController.cs",
+              "ToolTip": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Controllers\\AdminOperationsController.cs",
+              "RelativeToolTip": "Prj_Web_BanMayTinh\\Controllers\\AdminOperationsController.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAIwGcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T19:29:18.433Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "TrangThaiDonHang.cs",
+              "DocumentMoniker": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Models\\TrangThaiDonHang.cs",
+              "RelativeDocumentMoniker": "Prj_Web_BanMayTinh\\Models\\TrangThaiDonHang.cs",
+              "ToolTip": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Models\\TrangThaiDonHang.cs",
+              "RelativeToolTip": "Prj_Web_BanMayTinh\\Models\\TrangThaiDonHang.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T15:25:18.796Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "_ManageNav.cshtml",
+              "DocumentMoniker": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Areas\\Identity\\Pages\\Account\\Manage\\_ManageNav.cshtml",
+              "RelativeDocumentMoniker": "Prj_Web_BanMayTinh\\Areas\\Identity\\Pages\\Account\\Manage\\_ManageNav.cshtml",
+              "ToolTip": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Areas\\Identity\\Pages\\Account\\Manage\\_ManageNav.cshtml",
+              "RelativeToolTip": "Prj_Web_BanMayTinh\\Areas\\Identity\\Pages\\Account\\Manage\\_ManageNav.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-30T19:11:56.975Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ManageNavPages.cs",
+              "DocumentMoniker": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Areas\\Identity\\Pages\\Account\\Manage\\ManageNavPages.cs",
+              "RelativeDocumentMoniker": "Prj_Web_BanMayTinh\\Areas\\Identity\\Pages\\Account\\Manage\\ManageNavPages.cs",
+              "ToolTip": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Areas\\Identity\\Pages\\Account\\Manage\\ManageNavPages.cs",
+              "RelativeToolTip": "Prj_Web_BanMayTinh\\Areas\\Identity\\Pages\\Account\\Manage\\ManageNavPages.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-15T18:19:35.378Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Checkout.cshtml",
+              "DocumentMoniker": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Views\\GioHang\\Checkout.cshtml",
+              "RelativeDocumentMoniker": "Prj_Web_BanMayTinh\\Views\\GioHang\\Checkout.cshtml",
+              "ToolTip": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Views\\GioHang\\Checkout.cshtml",
+              "RelativeToolTip": "Prj_Web_BanMayTinh\\Views\\GioHang\\Checkout.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAAEAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-30T18:36:59.325Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Prj_Web_BanMayTinh\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Prj_Web_BanMayTinh\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAEQAAAAAAAAAAAAAAIoAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-16T04:10:33.153Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "_LoginPartial.cshtml",
+              "DocumentMoniker": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Views\\Shared\\_LoginPartial.cshtml",
+              "RelativeDocumentMoniker": "Prj_Web_BanMayTinh\\Views\\Shared\\_LoginPartial.cshtml",
+              "ToolTip": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Views\\Shared\\_LoginPartial.cshtml",
+              "RelativeToolTip": "Prj_Web_BanMayTinh\\Views\\Shared\\_LoginPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-18T08:33:20.809Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "GioHang.cs",
+              "DocumentMoniker": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Models\\GioHang.cs",
+              "RelativeDocumentMoniker": "Prj_Web_BanMayTinh\\Models\\GioHang.cs",
+              "ToolTip": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Models\\GioHang.cs",
+              "RelativeToolTip": "Prj_Web_BanMayTinh\\Models\\GioHang.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T15:24:35.747Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "GioHangRepository.cs",
+              "DocumentMoniker": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Repositories\\GioHangRepository.cs",
+              "RelativeDocumentMoniker": "Prj_Web_BanMayTinh\\Repositories\\GioHangRepository.cs",
+              "ToolTip": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Repositories\\GioHangRepository.cs",
+              "RelativeToolTip": "Prj_Web_BanMayTinh\\Repositories\\GioHangRepository.cs",
+              "ViewState": "AgIAAKsAAAAAAAAAAAAswN4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T17:35:22.498Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "OrderDetailModalDTO.cs",
+              "DocumentMoniker": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Models\\DTOs\\OrderDetailModalDTO.cs",
+              "RelativeDocumentMoniker": "Prj_Web_BanMayTinh\\Models\\DTOs\\OrderDetailModalDTO.cs",
+              "ToolTip": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Models\\DTOs\\OrderDetailModalDTO.cs",
+              "RelativeToolTip": "Prj_Web_BanMayTinh\\Models\\DTOs\\OrderDetailModalDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T19:25:29.936Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "GioHangController.cs",
+              "DocumentMoniker": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Controllers\\GioHangController.cs",
+              "RelativeDocumentMoniker": "Prj_Web_BanMayTinh\\Controllers\\GioHangController.cs",
+              "ToolTip": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Controllers\\GioHangController.cs",
+              "RelativeToolTip": "Prj_Web_BanMayTinh\\Controllers\\GioHangController.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAmwEIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T18:09:49.63Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "DataSeed.cs",
+              "DocumentMoniker": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Data\\DataSeed.cs",
+              "RelativeDocumentMoniker": "Prj_Web_BanMayTinh\\Data\\DataSeed.cs",
+              "ToolTip": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Data\\DataSeed.cs",
+              "RelativeToolTip": "Prj_Web_BanMayTinh\\Data\\DataSeed.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T15:41:14.132Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "GlobalUsings.cs",
+              "DocumentMoniker": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\GlobalUsings.cs",
+              "RelativeDocumentMoniker": "Prj_Web_BanMayTinh\\GlobalUsings.cs",
+              "ToolTip": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\GlobalUsings.cs",
+              "RelativeToolTip": "Prj_Web_BanMayTinh\\GlobalUsings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T16:11:06.884Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Prj_Web_BanMayTinh\\Controllers\\HomeController.cs",
+              "ToolTip": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Prj_Web_BanMayTinh\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAACMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T16:47:26.202Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "OrderSuccess.cshtml",
+              "DocumentMoniker": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Views\\GioHang\\OrderSuccess.cshtml",
+              "RelativeDocumentMoniker": "Prj_Web_BanMayTinh\\Views\\GioHang\\OrderSuccess.cshtml",
+              "ToolTip": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Views\\GioHang\\OrderSuccess.cshtml",
+              "RelativeToolTip": "Prj_Web_BanMayTinh\\Views\\GioHang\\OrderSuccess.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-30T18:36:12.285Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "OrderFailure.cshtml",
+              "DocumentMoniker": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Views\\GioHang\\OrderFailure.cshtml",
+              "RelativeDocumentMoniker": "Prj_Web_BanMayTinh\\Views\\GioHang\\OrderFailure.cshtml",
+              "ToolTip": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Views\\GioHang\\OrderFailure.cshtml",
+              "RelativeToolTip": "Prj_Web_BanMayTinh\\Views\\GioHang\\OrderFailure.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-30T18:35:45.098Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "GetUserCart.cshtml",
+              "DocumentMoniker": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Views\\GioHang\\GetUserCart.cshtml",
+              "RelativeDocumentMoniker": "Prj_Web_BanMayTinh\\Views\\GioHang\\GetUserCart.cshtml",
+              "ToolTip": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Views\\GioHang\\GetUserCart.cshtml",
+              "RelativeToolTip": "Prj_Web_BanMayTinh\\Views\\GioHang\\GetUserCart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-27T18:41:20.238Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "IGioHangRepository.cs",
+              "DocumentMoniker": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Repositories\\IGioHangRepository.cs",
+              "RelativeDocumentMoniker": "Prj_Web_BanMayTinh\\Repositories\\IGioHangRepository.cs",
+              "ToolTip": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Repositories\\IGioHangRepository.cs",
+              "RelativeToolTip": "Prj_Web_BanMayTinh\\Repositories\\IGioHangRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T18:12:18.707Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "SanPhamDisplayModel.cs",
+              "DocumentMoniker": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Models\\DTOs\\SanPhamDisplayModel.cs",
+              "RelativeDocumentMoniker": "Prj_Web_BanMayTinh\\Models\\DTOs\\SanPhamDisplayModel.cs",
+              "ToolTip": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Models\\DTOs\\SanPhamDisplayModel.cs",
+              "RelativeToolTip": "Prj_Web_BanMayTinh\\Models\\DTOs\\SanPhamDisplayModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T16:52:30.774Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "StockDisplayModel.cs",
+              "DocumentMoniker": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Models\\DTOs\\StockDisplayModel.cs",
+              "RelativeDocumentMoniker": "Prj_Web_BanMayTinh\\Models\\DTOs\\StockDisplayModel.cs",
+              "ToolTip": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Models\\DTOs\\StockDisplayModel.cs",
+              "RelativeToolTip": "Prj_Web_BanMayTinh\\Models\\DTOs\\StockDisplayModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T20:39:14.049Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "SanPhamDTO.cs",
+              "DocumentMoniker": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Models\\DTOs\\SanPhamDTO.cs",
+              "RelativeDocumentMoniker": "Prj_Web_BanMayTinh\\Models\\DTOs\\SanPhamDTO.cs",
+              "ToolTip": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Models\\DTOs\\SanPhamDTO.cs",
+              "RelativeToolTip": "Prj_Web_BanMayTinh\\Models\\DTOs\\SanPhamDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T05:24:15.183Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "SanPham.cs",
+              "DocumentMoniker": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Models\\SanPham.cs",
+              "RelativeDocumentMoniker": "Prj_Web_BanMayTinh\\Models\\SanPham.cs",
+              "ToolTip": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Models\\SanPham.cs",
+              "RelativeToolTip": "Prj_Web_BanMayTinh\\Models\\SanPham.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T15:23:27.691Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "ThuongHieuRepository.cs",
+              "DocumentMoniker": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Repositories\\ThuongHieuRepository.cs",
+              "RelativeDocumentMoniker": "Prj_Web_BanMayTinh\\Repositories\\ThuongHieuRepository.cs",
+              "ToolTip": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Repositories\\ThuongHieuRepository.cs",
+              "RelativeToolTip": "Prj_Web_BanMayTinh\\Repositories\\ThuongHieuRepository.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAA9wA0AAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T02:29:10.166Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "ChiTietSanPhamController.cs",
+              "DocumentMoniker": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Controllers\\ChiTietSanPhamController.cs",
+              "RelativeDocumentMoniker": "Prj_Web_BanMayTinh\\Controllers\\ChiTietSanPhamController.cs",
+              "ToolTip": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Controllers\\ChiTietSanPhamController.cs",
+              "RelativeToolTip": "Prj_Web_BanMayTinh\\Controllers\\ChiTietSanPhamController.cs",
+              "ViewState": "AgIAAHEAAAAAAAAAAAAuwCIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T04:12:07.189Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "DangKyBaoTriController.cs",
+              "DocumentMoniker": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Controllers\\DangKyBaoTriController.cs",
+              "RelativeDocumentMoniker": "Prj_Web_BanMayTinh\\Controllers\\DangKyBaoTriController.cs",
+              "ToolTip": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Controllers\\DangKyBaoTriController.cs",
+              "RelativeToolTip": "Prj_Web_BanMayTinh\\Controllers\\DangKyBaoTriController.cs",
+              "ViewState": "AgIAAMkAAAAAAAAAAAAqwNEAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T04:01:43.41Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "LichSuBaoTriController.cs",
+              "DocumentMoniker": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Controllers\\LichSuBaoTriController.cs",
+              "RelativeDocumentMoniker": "Prj_Web_BanMayTinh\\Controllers\\LichSuBaoTriController.cs",
+              "ToolTip": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Controllers\\LichSuBaoTriController.cs",
+              "RelativeToolTip": "Prj_Web_BanMayTinh\\Controllers\\LichSuBaoTriController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T04:03:36.208Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "ThuongHieuController.cs",
+              "DocumentMoniker": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Controllers\\ThuongHieuController.cs",
+              "RelativeDocumentMoniker": "Prj_Web_BanMayTinh\\Controllers\\ThuongHieuController.cs",
+              "ToolTip": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Controllers\\ThuongHieuController.cs",
+              "RelativeToolTip": "Prj_Web_BanMayTinh\\Controllers\\ThuongHieuController.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAwwDEAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T02:35:37.445Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "ChiTietSanPhamRepository.cs",
+              "DocumentMoniker": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Repositories\\ChiTietSanPhamRepository.cs",
+              "RelativeDocumentMoniker": "Prj_Web_BanMayTinh\\Repositories\\ChiTietSanPhamRepository.cs",
+              "ToolTip": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Repositories\\ChiTietSanPhamRepository.cs",
+              "RelativeToolTip": "Prj_Web_BanMayTinh\\Repositories\\ChiTietSanPhamRepository.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAgwEwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T04:03:20.027Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "ChiTietSanPham.cs",
+              "DocumentMoniker": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Models\\ChiTietSanPham.cs",
+              "RelativeDocumentMoniker": "Prj_Web_BanMayTinh\\Models\\ChiTietSanPham.cs",
+              "ToolTip": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Models\\ChiTietSanPham.cs",
+              "RelativeToolTip": "Prj_Web_BanMayTinh\\Models\\ChiTietSanPham.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T04:01:26.976Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "SanPhamController.cs",
+              "DocumentMoniker": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Controllers\\SanPhamController.cs",
+              "RelativeDocumentMoniker": "Prj_Web_BanMayTinh\\Controllers\\SanPhamController.cs",
+              "ToolTip": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Controllers\\SanPhamController.cs",
+              "RelativeToolTip": "Prj_Web_BanMayTinh\\Controllers\\SanPhamController.cs",
+              "ViewState": "AgIAAKoAAAAAAAAAAAAuwJ4AAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T05:38:18.762Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "TopNSoldSanPhamModels.cs",
+              "DocumentMoniker": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Models\\DTOs\\TopNSoldSanPhamModels.cs",
+              "RelativeDocumentMoniker": "Prj_Web_BanMayTinh\\Models\\DTOs\\TopNSoldSanPhamModels.cs",
+              "ToolTip": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Models\\DTOs\\TopNSoldSanPhamModels.cs",
+              "RelativeToolTip": "Prj_Web_BanMayTinh\\Models\\DTOs\\TopNSoldSanPhamModels.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T14:47:15.64Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "ThuongHieuDTO.cs",
+              "DocumentMoniker": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Models\\DTOs\\ThuongHieuDTO.cs",
+              "RelativeDocumentMoniker": "Prj_Web_BanMayTinh\\Models\\DTOs\\ThuongHieuDTO.cs",
+              "ToolTip": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Models\\DTOs\\ThuongHieuDTO.cs",
+              "RelativeToolTip": "Prj_Web_BanMayTinh\\Models\\DTOs\\ThuongHieuDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T02:34:22.807Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "DangKyBaoTri.cs",
+              "DocumentMoniker": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Models\\DangKyBaoTri.cs",
+              "RelativeDocumentMoniker": "Prj_Web_BanMayTinh\\Models\\DangKyBaoTri.cs",
+              "ToolTip": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Models\\DangKyBaoTri.cs",
+              "RelativeToolTip": "Prj_Web_BanMayTinh\\Models\\DangKyBaoTri.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T03:40:13.655Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "Register.cshtml.cs",
+              "DocumentMoniker": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Areas\\Identity\\Pages\\Account\\Register.cshtml.cs",
+              "RelativeDocumentMoniker": "Prj_Web_BanMayTinh\\Areas\\Identity\\Pages\\Account\\Register.cshtml.cs",
+              "ToolTip": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Areas\\Identity\\Pages\\Account\\Register.cshtml.cs",
+              "RelativeToolTip": "Prj_Web_BanMayTinh\\Areas\\Identity\\Pages\\Account\\Register.cshtml.cs",
+              "ViewState": "AgIAAG8AAAAAAAAAAAAkwHsAAABWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T15:39:06.664Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "Prj_Web_BanMayTinh\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "ToolTip": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "RelativeToolTip": "Prj_Web_BanMayTinh\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "ViewState": "AgIAADkAAAAAAAAAAAAAADsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-26T15:37:52.182Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "FileService.cs",
+              "DocumentMoniker": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Shared\\FileService.cs",
+              "RelativeDocumentMoniker": "Prj_Web_BanMayTinh\\Shared\\FileService.cs",
+              "ToolTip": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Shared\\FileService.cs",
+              "RelativeToolTip": "Prj_Web_BanMayTinh\\Shared\\FileService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T05:39:40.184Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "PhanQuyen.cs",
+              "DocumentMoniker": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Constans\\PhanQuyen.cs",
+              "RelativeDocumentMoniker": "Prj_Web_BanMayTinh\\Constans\\PhanQuyen.cs",
+              "ToolTip": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Constans\\PhanQuyen.cs",
+              "RelativeToolTip": "Prj_Web_BanMayTinh\\Constans\\PhanQuyen.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T15:37:15.132Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "PaymentMethods.cs",
+              "DocumentMoniker": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Constans\\PaymentMethods.cs",
+              "RelativeDocumentMoniker": "Prj_Web_BanMayTinh\\Constans\\PaymentMethods.cs",
+              "ToolTip": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Constans\\PaymentMethods.cs",
+              "RelativeToolTip": "Prj_Web_BanMayTinh\\Constans\\PaymentMethods.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T18:06:54.65Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "Prj_Web_BanMayTinh\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "Prj_Web_BanMayTinh\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T15:33:29.1Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "Prj_Web_BanMayTinh\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "ToolTip": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "RelativeToolTip": "Prj_Web_BanMayTinh\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-04T07:48:39.758Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "IHomeRepository.cs",
+              "DocumentMoniker": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Repositories\\IHomeRepository.cs",
+              "RelativeDocumentMoniker": "Prj_Web_BanMayTinh\\Repositories\\IHomeRepository.cs",
+              "ToolTip": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Repositories\\IHomeRepository.cs",
+              "RelativeToolTip": "Prj_Web_BanMayTinh\\Repositories\\IHomeRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAABYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T16:45:12.958Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Areas\\Identity\\Pages\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "Prj_Web_BanMayTinh\\Areas\\Identity\\Pages\\_ViewStart.cshtml",
+              "ToolTip": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Areas\\Identity\\Pages\\_ViewStart.cshtml",
+              "RelativeToolTip": "Prj_Web_BanMayTinh\\Areas\\Identity\\Pages\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-18T09:04:18.855Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "Logout.cshtml",
+              "DocumentMoniker": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Areas\\Identity\\Pages\\Account\\Logout.cshtml",
+              "RelativeDocumentMoniker": "Prj_Web_BanMayTinh\\Areas\\Identity\\Pages\\Account\\Logout.cshtml",
+              "ToolTip": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Areas\\Identity\\Pages\\Account\\Logout.cshtml",
+              "RelativeToolTip": "Prj_Web_BanMayTinh\\Areas\\Identity\\Pages\\Account\\Logout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-18T08:35:39.357Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "ChiTietDonHang.cs",
+              "DocumentMoniker": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Models\\ChiTietDonHang.cs",
+              "RelativeDocumentMoniker": "Prj_Web_BanMayTinh\\Models\\ChiTietDonHang.cs",
+              "ToolTip": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Models\\ChiTietDonHang.cs",
+              "RelativeToolTip": "Prj_Web_BanMayTinh\\Models\\ChiTietDonHang.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T15:24:12.313Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "LichSuBaoTri.cs",
+              "DocumentMoniker": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Models\\LichSuBaoTri.cs",
+              "RelativeDocumentMoniker": "Prj_Web_BanMayTinh\\Models\\LichSuBaoTri.cs",
+              "ToolTip": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Models\\LichSuBaoTri.cs",
+              "RelativeToolTip": "Prj_Web_BanMayTinh\\Models\\LichSuBaoTri.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBJwBgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T03:40:46.436Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "ChiTietGioHang.cs",
+              "DocumentMoniker": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Models\\ChiTietGioHang.cs",
+              "RelativeDocumentMoniker": "Prj_Web_BanMayTinh\\Models\\ChiTietGioHang.cs",
+              "ToolTip": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Models\\ChiTietGioHang.cs",
+              "RelativeToolTip": "Prj_Web_BanMayTinh\\Models\\ChiTietGioHang.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T15:24:52.899Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "GoiBaoTri.cs",
+              "DocumentMoniker": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Models\\GoiBaoTri.cs",
+              "RelativeDocumentMoniker": "Prj_Web_BanMayTinh\\Models\\GoiBaoTri.cs",
+              "ToolTip": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Models\\GoiBaoTri.cs",
+              "RelativeToolTip": "Prj_Web_BanMayTinh\\Models\\GoiBaoTri.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T03:39:46.159Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "DonHang.cs",
+              "DocumentMoniker": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Models\\DonHang.cs",
+              "RelativeDocumentMoniker": "Prj_Web_BanMayTinh\\Models\\DonHang.cs",
+              "ToolTip": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Models\\DonHang.cs",
+              "RelativeToolTip": "Prj_Web_BanMayTinh\\Models\\DonHang.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwCgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T15:23:53.112Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "Prj_Web_BanMayTinh\\Models\\ErrorViewModel.cs",
+              "ToolTip": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "Prj_Web_BanMayTinh\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T15:26:51.904Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "HangTon.cs",
+              "DocumentMoniker": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Models\\HangTon.cs",
+              "RelativeDocumentMoniker": "Prj_Web_BanMayTinh\\Models\\HangTon.cs",
+              "ToolTip": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Models\\HangTon.cs",
+              "RelativeToolTip": "Prj_Web_BanMayTinh\\Models\\HangTon.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T16:15:32.888Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 69,
+              "Title": "StockDTO.cs",
+              "DocumentMoniker": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Models\\DTOs\\StockDTO.cs",
+              "RelativeDocumentMoniker": "Prj_Web_BanMayTinh\\Models\\DTOs\\StockDTO.cs",
+              "ToolTip": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Models\\DTOs\\StockDTO.cs",
+              "RelativeToolTip": "Prj_Web_BanMayTinh\\Models\\DTOs\\StockDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T20:38:30.661Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 70,
+              "Title": "UpdateOrderStatusModel.cs",
+              "DocumentMoniker": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Models\\DTOs\\UpdateOrderStatusModel.cs",
+              "RelativeDocumentMoniker": "Prj_Web_BanMayTinh\\Models\\DTOs\\UpdateOrderStatusModel.cs",
+              "ToolTip": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Models\\DTOs\\UpdateOrderStatusModel.cs",
+              "RelativeToolTip": "Prj_Web_BanMayTinh\\Models\\DTOs\\UpdateOrderStatusModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T19:26:49.103Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 71,
+              "Title": "ThuongHieu.cs",
+              "DocumentMoniker": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Models\\ThuongHieu.cs",
+              "RelativeDocumentMoniker": "Prj_Web_BanMayTinh\\Models\\ThuongHieu.cs",
+              "ToolTip": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Models\\ThuongHieu.cs",
+              "RelativeToolTip": "Prj_Web_BanMayTinh\\Models\\ThuongHieu.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T15:23:08.326Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Views\\LichSuBaoTri\\Index.cshtml",
+              "RelativeDocumentMoniker": "Prj_Web_BanMayTinh\\Views\\LichSuBaoTri\\Index.cshtml",
+              "ToolTip": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Views\\LichSuBaoTri\\Index.cshtml",
+              "RelativeToolTip": "Prj_Web_BanMayTinh\\Views\\LichSuBaoTri\\Index.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAIBJwJ4AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-16T16:26:36.847Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Views\\SanPham\\Index.cshtml",
+              "RelativeDocumentMoniker": "Prj_Web_BanMayTinh\\Views\\SanPham\\Index.cshtml",
+              "ToolTip": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Views\\SanPham\\Index.cshtml",
+              "RelativeToolTip": "Prj_Web_BanMayTinh\\Views\\SanPham\\Index.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAIBJwCAAAABiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-02T12:53:20.837Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 74,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\appsettings.json",
+              "RelativeDocumentMoniker": "Prj_Web_BanMayTinh\\appsettings.json",
+              "ToolTip": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\appsettings.json",
+              "RelativeToolTip": "Prj_Web_BanMayTinh\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAACjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-26T15:19:31.47Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 76,
+              "Title": "GoiBaoTriController.cs",
+              "DocumentMoniker": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Controllers\\GoiBaoTriController.cs",
+              "RelativeDocumentMoniker": "Prj_Web_BanMayTinh\\Controllers\\GoiBaoTriController.cs",
+              "ToolTip": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Controllers\\GoiBaoTriController.cs",
+              "RelativeToolTip": "Prj_Web_BanMayTinh\\Controllers\\GoiBaoTriController.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAIwBwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T04:00:42.453Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 79,
+              "Title": "_AuthLayout.cshtml",
+              "DocumentMoniker": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Views\\Shared\\_AuthLayout.cshtml",
+              "RelativeDocumentMoniker": "Prj_Web_BanMayTinh\\Views\\Shared\\_AuthLayout.cshtml",
+              "ToolTip": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Views\\Shared\\_AuthLayout.cshtml",
+              "RelativeToolTip": "Prj_Web_BanMayTinh\\Views\\Shared\\_AuthLayout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-04T08:33:58.073Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 73,
+              "Title": "LichSuBaoTriRepository.cs",
+              "DocumentMoniker": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Repositories\\LichSuBaoTriRepository.cs",
+              "RelativeDocumentMoniker": "Prj_Web_BanMayTinh\\Repositories\\LichSuBaoTriRepository.cs",
+              "ToolTip": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Repositories\\LichSuBaoTriRepository.cs",
+              "RelativeToolTip": "Prj_Web_BanMayTinh\\Repositories\\LichSuBaoTriRepository.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAcwBkAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T03:49:19.818Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 72,
+              "Title": "AddSanPham.cshtml",
+              "DocumentMoniker": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Views\\SanPham\\AddSanPham.cshtml",
+              "RelativeDocumentMoniker": "Prj_Web_BanMayTinh\\Views\\SanPham\\AddSanPham.cshtml",
+              "ToolTip": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Views\\SanPham\\AddSanPham.cshtml",
+              "RelativeToolTip": "Prj_Web_BanMayTinh\\Views\\SanPham\\AddSanPham.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-02T12:57:45.982Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 75,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Views\\DangKyBaoTri\\Index.cshtml",
+              "RelativeDocumentMoniker": "Prj_Web_BanMayTinh\\Views\\DangKyBaoTri\\Index.cshtml",
+              "ToolTip": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Views\\DangKyBaoTri\\Index.cshtml",
+              "RelativeToolTip": "Prj_Web_BanMayTinh\\Views\\DangKyBaoTri\\Index.cshtml",
+              "ViewState": "AgIAAFIAAAAAAAAAAAAuwG8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-16T05:16:20.1Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 77,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Views\\DangKyBaoTri\\Create.cshtml",
+              "RelativeDocumentMoniker": "Prj_Web_BanMayTinh\\Views\\DangKyBaoTri\\Create.cshtml",
+              "ToolTip": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Views\\DangKyBaoTri\\Create.cshtml",
+              "RelativeToolTip": "Prj_Web_BanMayTinh\\Views\\DangKyBaoTri\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAMIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-16T08:09:17.469Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 78,
+              "Title": "DangKyBaoTriRepository.cs",
+              "DocumentMoniker": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Repositories\\DangKyBaoTriRepository.cs",
+              "RelativeDocumentMoniker": "Prj_Web_BanMayTinh\\Repositories\\DangKyBaoTriRepository.cs",
+              "ToolTip": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Repositories\\DangKyBaoTriRepository.cs",
+              "RelativeToolTip": "Prj_Web_BanMayTinh\\Repositories\\DangKyBaoTriRepository.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAwwD4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T03:49:40.869Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 80,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Views\\DangKyBaoTri\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Prj_Web_BanMayTinh\\Views\\DangKyBaoTri\\Edit.cshtml",
+              "ToolTip": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Views\\DangKyBaoTri\\Edit.cshtml",
+              "RelativeToolTip": "Prj_Web_BanMayTinh\\Views\\DangKyBaoTri\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-16T09:25:45.218Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 81,
+              "Title": "IUserOrderRepository.cs",
+              "DocumentMoniker": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Repositories\\IUserOrderRepository.cs",
+              "RelativeDocumentMoniker": "Prj_Web_BanMayTinh\\Repositories\\IUserOrderRepository.cs",
+              "ToolTip": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Repositories\\IUserOrderRepository.cs",
+              "RelativeToolTip": "Prj_Web_BanMayTinh\\Repositories\\IUserOrderRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T18:45:34.858Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 86,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Views\\GoiBaoTri\\Details.cshtml",
+              "RelativeDocumentMoniker": "Prj_Web_BanMayTinh\\Views\\GoiBaoTri\\Details.cshtml",
+              "ToolTip": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Views\\GoiBaoTri\\Details.cshtml",
+              "RelativeToolTip": "Prj_Web_BanMayTinh\\Views\\GoiBaoTri\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-16T04:53:08.555Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 82,
+              "Title": "20251117012309_createDB.cs",
+              "DocumentMoniker": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Migrations\\20251117012309_createDB.cs",
+              "RelativeDocumentMoniker": "Prj_Web_BanMayTinh\\Migrations\\20251117012309_createDB.cs",
+              "ToolTip": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Migrations\\20251117012309_createDB.cs",
+              "RelativeToolTip": "Prj_Web_BanMayTinh\\Migrations\\20251117012309_createDB.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T01:23:09.393Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 85,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Views\\GoiBaoTri\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Prj_Web_BanMayTinh\\Views\\GoiBaoTri\\Edit.cshtml",
+              "ToolTip": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Views\\GoiBaoTri\\Edit.cshtml",
+              "RelativeToolTip": "Prj_Web_BanMayTinh\\Views\\GoiBaoTri\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-16T04:45:02.295Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 84,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Views\\GoiBaoTri\\Index.cshtml",
+              "RelativeDocumentMoniker": "Prj_Web_BanMayTinh\\Views\\GoiBaoTri\\Index.cshtml",
+              "ToolTip": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Views\\GoiBaoTri\\Index.cshtml",
+              "RelativeToolTip": "Prj_Web_BanMayTinh\\Views\\GoiBaoTri\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-16T04:06:56.01Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 83,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Views\\GoiBaoTri\\Create.cshtml",
+              "RelativeDocumentMoniker": "Prj_Web_BanMayTinh\\Views\\GoiBaoTri\\Create.cshtml",
+              "ToolTip": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Views\\GoiBaoTri\\Create.cshtml",
+              "RelativeToolTip": "Prj_Web_BanMayTinh\\Views\\GoiBaoTri\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-16T04:44:24.863Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 87,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Views\\ThuongHieu\\Index.cshtml",
+              "RelativeDocumentMoniker": "Prj_Web_BanMayTinh\\Views\\ThuongHieu\\Index.cshtml",
+              "ToolTip": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Views\\ThuongHieu\\Index.cshtml",
+              "RelativeToolTip": "Prj_Web_BanMayTinh\\Views\\ThuongHieu\\Index.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAIBJwAYAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-02T02:44:44.937Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 88,
+              "Title": "SanPhamRepository.cs",
+              "DocumentMoniker": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Repositories\\SanPhamRepository.cs",
+              "RelativeDocumentMoniker": "Prj_Web_BanMayTinh\\Repositories\\SanPhamRepository.cs",
+              "ToolTip": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Repositories\\SanPhamRepository.cs",
+              "RelativeToolTip": "Prj_Web_BanMayTinh\\Repositories\\SanPhamRepository.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAwDMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T05:27:01.52Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 89,
+              "Title": "GoiBaoTriRepository.cs",
+              "DocumentMoniker": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Repositories\\GoiBaoTriRepository.cs",
+              "RelativeDocumentMoniker": "Prj_Web_BanMayTinh\\Repositories\\GoiBaoTriRepository.cs",
+              "ToolTip": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Repositories\\GoiBaoTriRepository.cs",
+              "RelativeToolTip": "Prj_Web_BanMayTinh\\Repositories\\GoiBaoTriRepository.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAQwD4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T03:49:52.62Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 91,
+              "Title": "20251116042023_addNewTable.cs",
+              "DocumentMoniker": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Migrations\\20251116042023_addNewTable.cs",
+              "RelativeDocumentMoniker": "Prj_Web_BanMayTinh\\Migrations\\20251116042023_addNewTable.cs",
+              "ToolTip": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Migrations\\20251116042023_addNewTable.cs",
+              "RelativeToolTip": "Prj_Web_BanMayTinh\\Migrations\\20251116042023_addNewTable.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T04:20:23.478Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 90,
+              "Title": "20251116042613_addNewTable.cs",
+              "DocumentMoniker": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Migrations\\20251116042613_addNewTable.cs",
+              "RelativeDocumentMoniker": "Prj_Web_BanMayTinh\\Migrations\\20251116042613_addNewTable.cs",
+              "ToolTip": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Migrations\\20251116042613_addNewTable.cs",
+              "RelativeToolTip": "Prj_Web_BanMayTinh\\Migrations\\20251116042613_addNewTable.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T04:26:13.358Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 92,
+              "Title": "UserOrders.cshtml",
+              "DocumentMoniker": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Views\\UserOrder\\UserOrders.cshtml",
+              "RelativeDocumentMoniker": "Prj_Web_BanMayTinh\\Views\\UserOrder\\UserOrders.cshtml",
+              "ToolTip": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Views\\UserOrder\\UserOrders.cshtml",
+              "RelativeToolTip": "Prj_Web_BanMayTinh\\Views\\UserOrder\\UserOrders.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAIBJwBUAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-30T19:03:49.848Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 93,
+              "Title": "ReportsController.cs",
+              "DocumentMoniker": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Controllers\\ReportsController.cs",
+              "RelativeDocumentMoniker": "Prj_Web_BanMayTinh\\Controllers\\ReportsController.cs",
+              "ToolTip": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Controllers\\ReportsController.cs",
+              "RelativeToolTip": "Prj_Web_BanMayTinh\\Controllers\\ReportsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T15:12:46.268Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 94,
+              "Title": "20251106035622_addChiTietSP.cs",
+              "DocumentMoniker": "D:\\C2\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Migrations\\20251106035622_addChiTietSP.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\C2\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Migrations\\20251106035622_addChiTietSP.cs",
+              "ToolTip": "D:\\C2\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Migrations\\20251106035622_addChiTietSP.cs",
+              "RelativeToolTip": "..\\..\\..\\C2\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Migrations\\20251106035622_addChiTietSP.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T03:56:22.835Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 95,
+              "Title": "20251106034439_addChiTietSP.cs",
+              "DocumentMoniker": "D:\\C2\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Migrations\\20251106034439_addChiTietSP.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\C2\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Migrations\\20251106034439_addChiTietSP.cs",
+              "ToolTip": "D:\\C2\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Migrations\\20251106034439_addChiTietSP.cs",
+              "RelativeToolTip": "..\\..\\..\\C2\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Migrations\\20251106034439_addChiTietSP.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T03:44:39.511Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 96,
+              "Title": "UpdateSanPham.cshtml",
+              "DocumentMoniker": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Views\\SanPham\\UpdateSanPham.cshtml",
+              "RelativeDocumentMoniker": "Prj_Web_BanMayTinh\\Views\\SanPham\\UpdateSanPham.cshtml",
+              "ToolTip": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Views\\SanPham\\UpdateSanPham.cshtml",
+              "RelativeToolTip": "Prj_Web_BanMayTinh\\Views\\SanPham\\UpdateSanPham.cshtml",
+              "ViewState": "AgIAABwAAAAAAAAAAAAmwCkAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-02T13:01:47.793Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 97,
+              "Title": "TopFiveSellingSanPhams.cshtml",
+              "DocumentMoniker": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Views\\Reports\\TopFiveSellingSanPhams.cshtml",
+              "RelativeDocumentMoniker": "Prj_Web_BanMayTinh\\Views\\Reports\\TopFiveSellingSanPhams.cshtml",
+              "ToolTip": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Views\\Reports\\TopFiveSellingSanPhams.cshtml",
+              "RelativeToolTip": "Prj_Web_BanMayTinh\\Views\\Reports\\TopFiveSellingSanPhams.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBJwAIAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-02T15:16:14.673Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 98,
+              "Title": "ReportRepository.cs",
+              "DocumentMoniker": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Repositories\\ReportRepository.cs",
+              "RelativeDocumentMoniker": "Prj_Web_BanMayTinh\\Repositories\\ReportRepository.cs",
+              "ToolTip": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Repositories\\ReportRepository.cs",
+              "RelativeToolTip": "Prj_Web_BanMayTinh\\Repositories\\ReportRepository.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAIBJwBMAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T15:02:37.939Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 102,
+              "Title": "AddThuongHieu.cshtml",
+              "DocumentMoniker": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Views\\ThuongHieu\\AddThuongHieu.cshtml",
+              "RelativeDocumentMoniker": "Prj_Web_BanMayTinh\\Views\\ThuongHieu\\AddThuongHieu.cshtml",
+              "ToolTip": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Views\\ThuongHieu\\AddThuongHieu.cshtml",
+              "RelativeToolTip": "Prj_Web_BanMayTinh\\Views\\ThuongHieu\\AddThuongHieu.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-02T02:50:55.97Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 103,
+              "Title": "ManageStock.cshtml",
+              "DocumentMoniker": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Views\\Stock\\ManageStock.cshtml",
+              "RelativeDocumentMoniker": "Prj_Web_BanMayTinh\\Views\\Stock\\ManageStock.cshtml",
+              "ToolTip": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Views\\Stock\\ManageStock.cshtml",
+              "RelativeToolTip": "Prj_Web_BanMayTinh\\Views\\Stock\\ManageStock.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-30T20:50:00.711Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 100,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "Prj_Web_BanMayTinh\\Views\\_ViewImports.cshtml",
+              "ToolTip": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "Prj_Web_BanMayTinh\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-02T13:51:11.664Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 99,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "Prj_Web_BanMayTinh\\Views\\_ViewStart.cshtml",
+              "ToolTip": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "Prj_Web_BanMayTinh\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-02T13:51:14.376Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 101,
+              "Title": "UpdateThuongHieu.cshtml",
+              "DocumentMoniker": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Views\\ThuongHieu\\UpdateThuongHieu.cshtml",
+              "RelativeDocumentMoniker": "Prj_Web_BanMayTinh\\Views\\ThuongHieu\\UpdateThuongHieu.cshtml",
+              "ToolTip": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Views\\ThuongHieu\\UpdateThuongHieu.cshtml",
+              "RelativeToolTip": "Prj_Web_BanMayTinh\\Views\\ThuongHieu\\UpdateThuongHieu.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-02T02:51:39.617Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 104,
+              "Title": "_AdminLayout.cshtml.css",
+              "DocumentMoniker": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Views\\Shared\\_AdminLayout.cshtml.css",
+              "RelativeDocumentMoniker": "Prj_Web_BanMayTinh\\Views\\Shared\\_AdminLayout.cshtml.css",
+              "ToolTip": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Views\\Shared\\_AdminLayout.cshtml.css",
+              "RelativeToolTip": "Prj_Web_BanMayTinh\\Views\\Shared\\_AdminLayout.cshtml.css",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAmwFoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-11-02T13:42:51.497Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 105,
+              "Title": "20251102020830_createDB.cs",
+              "DocumentMoniker": "D:\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Migrations\\20251102020830_createDB.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Migrations\\20251102020830_createDB.cs",
+              "ToolTip": "D:\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Migrations\\20251102020830_createDB.cs",
+              "RelativeToolTip": "..\\..\\..\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Migrations\\20251102020830_createDB.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T02:08:30.842Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 106,
+              "Title": "20251030230200_createDB.cs",
+              "DocumentMoniker": "D:\\CAD\\ASP_PRJ\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Migrations\\20251030230200_createDB.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\CAD\\ASP_PRJ\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Migrations\\20251030230200_createDB.cs",
+              "ToolTip": "D:\\CAD\\ASP_PRJ\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Migrations\\20251030230200_createDB.cs",
+              "RelativeToolTip": "..\\..\\..\\CAD\\ASP_PRJ\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Migrations\\20251030230200_createDB.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T23:02:00.727Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 107,
+              "Title": "ThanhToanModel.cs",
+              "DocumentMoniker": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Models\\DTOs\\ThanhToanModel.cs",
+              "RelativeDocumentMoniker": "Prj_Web_BanMayTinh\\Models\\DTOs\\ThanhToanModel.cs",
+              "ToolTip": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Models\\DTOs\\ThanhToanModel.cs",
+              "RelativeToolTip": "Prj_Web_BanMayTinh\\Models\\DTOs\\ThanhToanModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBJwBUAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T20:37:25.13Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 108,
+              "Title": "20251030222658_init2.cs",
+              "DocumentMoniker": "D:\\CAD\\ASP_PRJ\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Data\\Migrations\\20251030222658_init2.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\CAD\\ASP_PRJ\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Data\\Migrations\\20251030222658_init2.cs",
+              "ToolTip": "D:\\CAD\\ASP_PRJ\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Data\\Migrations\\20251030222658_init2.cs",
+              "RelativeToolTip": "..\\..\\..\\CAD\\ASP_PRJ\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Data\\Migrations\\20251030222658_init2.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T22:26:58.276Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 109,
+              "Title": "_Notifications.cshtml",
+              "DocumentMoniker": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Views\\Shared\\_Notifications.cshtml",
+              "RelativeDocumentMoniker": "Prj_Web_BanMayTinh\\Views\\Shared\\_Notifications.cshtml",
+              "ToolTip": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Views\\Shared\\_Notifications.cshtml",
+              "RelativeToolTip": "Prj_Web_BanMayTinh\\Views\\Shared\\_Notifications.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-26T19:14:53.872Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 110,
+              "Title": "20251030180445_mig3.cs",
+              "DocumentMoniker": "D:\\CAD\\ASP_PRJ\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Data\\Migrations\\20251030180445_mig3.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\CAD\\ASP_PRJ\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Data\\Migrations\\20251030180445_mig3.cs",
+              "ToolTip": "D:\\CAD\\ASP_PRJ\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Data\\Migrations\\20251030180445_mig3.cs",
+              "RelativeToolTip": "..\\..\\..\\CAD\\ASP_PRJ\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Data\\Migrations\\20251030180445_mig3.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T18:04:45.705Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 111,
+              "Title": "20251030180401_mig2.cs",
+              "DocumentMoniker": "D:\\CAD\\ASP_PRJ\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Data\\Migrations\\20251030180401_mig2.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\CAD\\ASP_PRJ\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Data\\Migrations\\20251030180401_mig2.cs",
+              "ToolTip": "D:\\CAD\\ASP_PRJ\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Data\\Migrations\\20251030180401_mig2.cs",
+              "RelativeToolTip": "..\\..\\..\\CAD\\ASP_PRJ\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Data\\Migrations\\20251030180401_mig2.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T18:04:01.239Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 112,
+              "Title": "_Layout.cshtml.css",
+              "DocumentMoniker": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Views\\Shared\\_Layout.cshtml.css",
+              "RelativeDocumentMoniker": "Prj_Web_BanMayTinh\\Views\\Shared\\_Layout.cshtml.css",
+              "ToolTip": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Views\\Shared\\_Layout.cshtml.css",
+              "RelativeToolTip": "Prj_Web_BanMayTinh\\Views\\Shared\\_Layout.cshtml.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-10-27T20:25:36.717Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 113,
+              "Title": "20251027162418_add-quantity-to-sanpham.cs",
+              "DocumentMoniker": "D:\\CAD\\ASP_PRJ\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Data\\Migrations\\20251027162418_add-quantity-to-sanpham.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\CAD\\ASP_PRJ\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Data\\Migrations\\20251027162418_add-quantity-to-sanpham.cs",
+              "ToolTip": "D:\\CAD\\ASP_PRJ\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Data\\Migrations\\20251027162418_add-quantity-to-sanpham.cs",
+              "RelativeToolTip": "..\\..\\..\\CAD\\ASP_PRJ\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Data\\Migrations\\20251027162418_add-quantity-to-sanpham.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T16:24:18.746Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 114,
+              "Title": "ScaffoldingReadMe.txt",
+              "DocumentMoniker": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\ScaffoldingReadMe.txt",
+              "RelativeDocumentMoniker": "Prj_Web_BanMayTinh\\ScaffoldingReadMe.txt",
+              "ToolTip": "D:\\web\\Nhom4_Web_BanMayTinh\\Prj_Web_BanMayTinh\\Prj_Web_BanMayTinh\\ScaffoldingReadMe.txt",
+              "RelativeToolTip": "Prj_Web_BanMayTinh\\ScaffoldingReadMe.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2025-10-26T15:21:31.187Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,223 @@
+﻿@using X.PagedList
+@using X.PagedList.Mvc.Core
+@model SanPhamDisplayModel
+@{
+    
+}
+<style>
+    .card-title {
+        font-size: 0.95rem;
+        font-weight: 600;
+    }
+
+    .card-text {
+        font-size: 0.85rem;
+    }
+
+    .card {
+    display: flex;
+    flex-direction: column;
+    height: 100%;               /* Card luôn full chiều cao của cột */
+    }
+
+    .card-body {
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;               /* Đẩy nút xuống dưới */
+    }
+
+    .card-body .small {
+    flex-grow: 1;               /* Phần mô tả chiếm hết không gian còn lại */
+    }
+
+    .card button,
+    .card .badge {
+    margin-top: auto;           /* Đảm bảo nút nằm sát đáy */
+    }
+
+
+    .form-select, .form-control {
+        min-width: 200px;
+    }
+    
+    .carousel img {
+        border-radius: 12px;
+        transition: transform 0.5s ease-in-out;
+    }
+
+    .carousel:hover img {
+        transform: scale(1.02);
+    }
+
+    .carousel-caption h5 {
+        font-weight: 700;
+    }
+
+    .carousel-caption p {
+        font-size: 0.9rem;
+    }
+
+</style>
+ <div class="my-2">
+    <form asp-action="Index" class="row row-cols-lg-auto g-3 align-items-center justify-content-center">
+ 
+
+   <div class="col-12">
+             <label class="visually-hidden" for="thuongHieuId">Thuong Hieu</label>
+            <select class="form-select" id="thuongHieuId" name="thuongHieuId">
+       <option selected>ThuongHieu</option>
+                 @foreach(var thuongHieu in Model.ThuongHieus)
+                 {
+                     <option selected="@(thuongHieu.MaThuongHieu == Model.ThuongHieuId)" value="@thuongHieu.MaThuongHieu">@thuongHieu.TenThuongHieu</option>
+                 }
+                
+     </select>
+   </div>
+
+
+         <div class="col-12">
+             <label class="visually-hidden" for="sTerm">Tim theo Thuong Hieu</label>
+             <div class="input-group">
+                 <div class="input-group-text"></div>
+                 <input type="text" class="form-control" value="@Model.STerm" id="sTerm" name="sTerm" placeholder="Tim kiem theo Thuong Hieu">
+             </div>
+         </div>
+
+   <div class="col-12">
+     <button type="submit" class="btn btn-primary">Search</button>
+     <a href="/Home/Index" class="btn btn-dark">Reset</a>
+   </div>
+ </form>
+ </div>
+
+<!-- Carousel quảng bá sản phẩm -->
+<div id="promoCarousel" class="carousel slide mb-4 shadow-sm rounded overflow-hidden"
+     data-bs-ride="carousel"
+     data-bs-interval="4000"
+     data-bs-pause="hover">
+
+    <div class="carousel-indicators">
+        <button type="button" data-bs-target="#promoCarousel" data-bs-slide-to="0" class="active" aria-current="true"></button>
+        <button type="button" data-bs-target="#promoCarousel" data-bs-slide-to="1"></button>
+        <button type="button" data-bs-target="#promoCarousel" data-bs-slide-to="2"></button>
+    </div>
+
+    <div class="carousel-inner">
+        <div class="carousel-item active">
+            <img src="/images/banner1.png" class="d-block w-100" alt="Khuyến mãi Laptop" style="height: 350px; object-fit: cover;">
+            <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded p-2">
+                <h5>Giảm giá Laptop lên tới 30%</h5>
+                <p>Các dòng gaming hot nhất 2025</p>
+            </div>
+        </div>
+
+        <div class="carousel-item">
+            <img src="/images/banner2.png" class="d-block w-100" alt="PC văn phòng" style="height: 350px; object-fit: cover;">
+            <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded p-2">
+                <h5>Máy tính văn phòng siêu tiết kiệm</h5>
+                <p>Hiệu năng ổn định - Giá chỉ từ 6 triệu</p>
+            </div>
+        </div>
+
+        <div class="carousel-item">
+            <img src="/images/banner3.png" class="d-block w-100" alt="Phụ kiện" style="height: 350px; object-fit: cover;">
+            <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded p-2">
+                <h5>Phụ kiện chính hãng</h5>
+                <p>Tai nghe, bàn phím, chuột, màn hình…</p>
+            </div>
+        </div>
+    </div>
+
+    <button class="carousel-control-prev" type="button" data-bs-target="#promoCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#promoCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+    </button>
+</div>
+
+
+<div class="container mt-4">
+    <div class="row justify-content-center">
+        @foreach (var sp in Model.SanPhams)
+        {
+            <div class="col-6 col-sm-4 col-md-3 col-lg-2 mb-4 d-flex">
+                <div class="card flex-fill text-center shadow-sm">
+                    <a href="@Url.Action("Details", "ChiTietSanPham", new { id = sp.MaSanPham })">
+                            <img src="@(string.IsNullOrEmpty(sp.HinhAnh) ? "/images/NoImage.png" : $"/images/{sp.HinhAnh}")"
+                                    class="card-img-top"
+                                    style="height: 180px; object-fit: cover; cursor: pointer;"
+                                    alt="@sp.TenSanPham" />
+                    </a>
+
+                    <div class="card-body p-2">
+                        <h6 class="card-title text-truncate" title="@sp.TenSanPham">@sp.TenSanPham</h6>
+                        <p class="small mb-2">
+                            <b>@sp.TenThuongHieu</b><br />
+                            <span>Mô tả: @sp.MoTa</span<br />
+                            <br />
+                            <span>@string.Format("{0:N0}₫", sp.Gia)</span>
+                        </p>
+                        @if (sp.SoLuong > 0)
+                        {
+                            <button type="button" onclick="add(@sp.MaSanPham)" class="btn btn-sm btn-primary w-100">
+                                Add to cart
+                            </button>
+                        }
+                        else
+                        {
+                            <span class="badge bg-danger w-100">Hết hàng</span>
+                        }
+                    </div>
+                </div>
+            </div>
+        }
+    </div>
+</div>
+
+<div class="d-flex justify-content-center mt-4">
+    @Html.PagedListPager(
+    Model.SanPhams,
+        page => Url.Action("Index", new { page, sTerm = Model.STerm, thuongHieuId = Model.ThuongHieuId }),
+        new PagedListRenderOptions
+        {
+            LiElementClasses = new[] { "page-item" },
+            PageClasses = new[] { "page-link" },
+            UlElementClasses = new[] { "pagination" },
+            DisplayLinkToPreviousPage = PagedListDisplayMode.IfNeeded,
+            DisplayLinkToNextPage = PagedListDisplayMode.IfNeeded
+        }
+        )
+</div>
+
+@section Scripts{
+    <script>
+        async function add(sanphamId) {
+             var usernameEl = document.getElementById("username");
+        if(usernameEl==null){
+            window.location.href = "/Identity/Account/Login";
+        }
+            try {
+                var response = await fetch(`/GioHang/AddItem?sanphamId=${sanphamId}`);
+                if (response.status == 200) {
+                    var result = await response.json();
+                    var cartCountEl = document.getElementById("cartCount");
+                    cartCountEl.innerHTML = result;
+                    window.location.href = "#cartCount";
+                }
+            }
+            catch (err) {
+                console.log(err);
+            }
+        }
+
+        var myCarousel = document.querySelector('#promoCarousel');
+        var carousel = new bootstrap.Carousel(myCarousel, {
+            interval: 4000, // thời gian chuyển slide (ms)
+            pause: 'hover', // dừng khi hover
+            ride: 'carousel' // tự động chạy khi load trang
+        });
+
+    </script>
+}
+

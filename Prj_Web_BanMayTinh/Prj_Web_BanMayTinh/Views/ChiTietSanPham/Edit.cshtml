@@ -1,0 +1,52 @@
+﻿@model Prj_Web_BanMayTinh.Models.ChiTietSanPham
+@{
+    ViewData["Title"] = "Cập nhật chi tiết sản phẩm";
+    Layout = "_AdminLayout";
+}
+
+<h2 class="mb-3">Cập nhật Chi tiết sản phẩm</h2>
+
+<form asp-action="Edit" method="post">
+    <input type="hidden" asp-for="Id" />
+    <input type="hidden" asp-for="MaSanPham" />
+
+    <div class="mb-3">
+        <label class="form-label">CPU</label>
+        <input asp-for="CPU" class="form-control" />
+    </div>
+
+    <div class="mb-3">
+        <label class="form-label">RAM</label>
+        <input asp-for="RAM" class="form-control" />
+    </div>
+
+    <div class="mb-3">
+        <label class="form-label">Ổ cứng</label>
+        <input asp-for="OCung" class="form-control" />
+    </div>
+
+    <div class="mb-3">
+        <label class="form-label">Card đồ họa</label>
+        <input asp-for="CardDoHoa" class="form-control" />
+    </div>
+
+    <div class="mb-3">
+        <label class="form-label">Hệ điều hành</label>
+        <input asp-for="HeDieuHanh" class="form-control" />
+    </div>
+
+    <div class="mb-3">
+        <label class="form-label">Pin</label>
+        <input asp-for="Pin" class="form-control" />
+    </div>
+
+    <div class="mb-3">
+        <label class="form-label">Mô tả thêm</label>
+        <textarea asp-for="MoTaThem" class="form-control" rows="3"></textarea>
+    </div>
+
+    <button type="submit" class="btn btn-primary">Lưu thay đổi</button>
+    <a asp-action="Index" class="btn btn-secondary">Quay lại</a>
+</form>
+
+

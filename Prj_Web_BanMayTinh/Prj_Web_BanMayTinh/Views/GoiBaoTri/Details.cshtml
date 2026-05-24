@@ -1,0 +1,32 @@
+﻿@model Prj_Web_BanMayTinh.Models.GoiBaoTri
+
+@{
+    ViewData["Title"] = "Chi tiết gói bảo trì";
+    Layout = "_AdminLayout";
+}
+
+<h2>@ViewData["Title"]</h2>
+
+<div class="card">
+    <div class="card-body">
+        <dl class="row">
+            <dt class="col-sm-3">Mã gói</dt>
+            <dd class="col-sm-9">@Model.MaGoiBaoTri</dd>
+
+            <dt class="col-sm-3">Tên gói</dt>
+            <dd class="col-sm-9">@Model.TenGoi</dd>
+
+            <dt class="col-sm-3">Thời hạn (tháng)</dt>
+            <dd class="col-sm-9">@Model.ThoiHanThang</dd>
+
+            <dt class="col-sm-3">Giá (VND)</dt>
+            <dd class="col-sm-9">@String.Format("{0:N0}", Model.Gia)</dd>
+
+            <dt class="col-sm-3">Mô tả</dt>
+            <dd class="col-sm-9">@Model.MoTa</dd>
+        </dl>
+    </div>
+</div>
+
+<a asp-action="Index" class="btn btn-secondary mt-3">Quay lại</a>
+<a asp-action="Edit" asp-route-id="@Model.MaGoiBaoTri" class="btn btn-primary mt-3">Sửa</a>

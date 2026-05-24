@@ -1,0 +1,58 @@
+﻿@model Prj_Web_BanMayTinh.Models.ChiTietSanPham
+@{
+    ViewData["Title"] = "Thêm chi tiết sản phẩm";
+    Layout = "_AdminLayout";
+}
+
+<h2>Thêm chi tiết sản phẩm</h2>
+
+<form asp-action="Add" method="post">
+    <div class="mb-3">
+        <label class="form-label">Sản phẩm</label>
+        <select asp-for="MaSanPham" class="form-select">
+            <option value="">-- Chọn sản phẩm --</option>
+            @foreach (var sp in ViewBag.SanPhams)
+            {
+                <option value="@sp.MaSanPham">@sp.TenSanPham</option>
+            }
+        </select>
+    </div>
+
+    <div class="mb-3">
+        <label>CPU</label>
+        <input asp-for="CPU" class="form-control" />
+    </div>
+
+    <div class="mb-3">
+        <label>RAM</label>
+        <input asp-for="RAM" class="form-control" />
+    </div>
+
+    <div class="mb-3">
+        <label>Ổ cứng</label>
+        <input asp-for="OCung" class="form-control" />
+    </div>
+
+    <div class="mb-3">
+        <label>Card đồ họa</label>
+        <input asp-for="CardDoHoa" class="form-control" />
+    </div>
+
+    <div class="mb-3">
+        <label>Hệ điều hành</label>
+        <input asp-for="HeDieuHanh" class="form-control" />
+    </div>
+
+    <div class="mb-3">
+        <label>Pin</label>
+        <input asp-for="Pin" class="form-control" />
+    </div>
+
+    <div class="mb-3">
+        <label>Mô tả thêm</label>
+        <textarea asp-for="MoTaThem" class="form-control"></textarea>
+    </div>
+
+    <button type="submit" class="btn btn-success">Lưu</button>
+    <a asp-action="Index" class="btn btn-secondary">Quay lại</a>
+</form>

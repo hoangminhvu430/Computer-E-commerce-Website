@@ -1,0 +1,66 @@
+﻿@model Prj_Web_BanMayTinh.Models.DangKyBaoTri
+
+@{
+    ViewData["Title"] = "Cập nhật đăng ký bảo trì";
+}
+
+<h2 class="mb-3">@ViewData["Title"]</h2>
+
+<form asp-action="Edit" method="post">
+
+    <input type="hidden" asp-for="MaDK" />
+
+    <div class="mb-3">
+        <label class="form-label">Đơn hàng</label>
+        <select id="donHangSelect" name="MaDonHang" class="form-select"
+                onchange="location.href='@Url.Action("Edit")?id=@Model.MaDK&maDonHang=' + this.value">
+            <option value="">-- Chọn đơn hàng --</option>
+
+            @foreach (var item in (SelectList)ViewBag.DonHangList)
+            {
+                <option value="@item.Value" selected="@(item.Selected ? "selected" : null)">
+                    @item.Text
+                </option>
+            }
+        </select>
+        <span asp-validation-for="MaDonHang" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label class="form-label">Sản phẩm</label>
+        <select name="MaSanPham" class="form-select">
+            <option value="">-- Chọn sản phẩm --</option>
+
+            @foreach (var item in (SelectList)ViewBag.SanPhamList)
+            {
+                <option value="@item.Value" selected="@(item.Selected ? "selected" : null)">
+                    @item.Text
+                </option>
+            }
+        </select>
+        <span asp-validation-for="MaSanPham" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label class="form-label">Gói bảo trì</label>
+        <select name="MaGoiBaoTri" class="form-select">
+            @foreach (var item in (SelectList)ViewBag.GoiBaoTriList)
+            {
+                <option value="@item.Value" selected="@(item.Selected ? "selected" : null)">
+                    @item.Text
+                </option>
+            }
+        </select>
+        <span asp-validation-for="MaGoiBaoTri" class="text-danger"></span>
+    </div>
+
+    <button class="btn btn-primary">Lưu thay đổi</button>
+    <a asp-action="Index" class="btn btn-secondary">Quay lại</a>
+
+</form>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}

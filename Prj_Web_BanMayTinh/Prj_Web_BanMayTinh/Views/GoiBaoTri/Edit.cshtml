@@ -1,0 +1,44 @@
+﻿@model Prj_Web_BanMayTinh.Models.GoiBaoTri
+
+@{
+    ViewData["Title"] = "Sửa gói bảo trì";
+    Layout = "_AdminLayout";
+}
+
+<h2>@ViewData["Title"]</h2>
+
+<form asp-action="Edit" method="post">
+    @* Bắt buộc phải gửi id ẩn để Update đúng bản ghi *@
+    <input type="hidden" asp-for="MaGoiBaoTri" />
+
+    <div class="mb-3">
+        <label asp-for="TenGoi" class="form-label"></label>
+        <input asp-for="TenGoi" class="form-control" />
+        <span asp-validation-for="TenGoi" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="ThoiHanThang" class="form-label"></label>
+        <input asp-for="ThoiHanThang" class="form-control" type="number" min="1" />
+        <span asp-validation-for="ThoiHanThang" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="Gia" class="form-label"></label>
+        <input asp-for="Gia" class="form-control" type="number" min="0" />
+        <span asp-validation-for="Gia" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="MoTa" class="form-label"></label>
+        <textarea asp-for="MoTa" class="form-control" rows="3"></textarea>
+        <span asp-validation-for="MoTa" class="text-danger"></span>
+    </div>
+
+    <button type="submit" class="btn btn-primary">Cập nhật</button>
+    <a asp-action="Index" class="btn btn-secondary">Hủy</a>
+</form>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

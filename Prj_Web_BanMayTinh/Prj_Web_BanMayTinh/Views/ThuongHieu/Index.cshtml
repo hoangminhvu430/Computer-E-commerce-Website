@@ -1,0 +1,29 @@
+﻿@model IEnumerable<ThuongHieu>
+@{
+    Layout = "_AdminLayout";
+    ViewData["Title"] = "Index";
+}
+
+<h2>Thương hiệu</h2>
+
+<a asp-action="AddThuongHieu" asp-controller="ThuongHieu" class="btn btn-primary">Add More</a>
+
+<table class="table table-striped my-2">
+    <tr>
+        <th>Genre</th>
+        <th>Action</th>
+    </tr>
+
+    @foreach (var genre in Model)
+    {
+        <tr>
+            <td>@genre.TenThuongHieu</td>
+            <td>
+                <a asp-action="UpdateThuongHieu" asp-controller="ThuongHieu" asp-route-id="@genre.MaThuongHieu" class="btn btn-success">Edit</a>
+                <a asp-action="DeleteThuongHieu" asp-controller="ThuongHieu" asp-route-id="@genre.MaThuongHieu" class="btn btn-danger" onclick="return window.confirm('Are you sure?')">Delete</a>
+            </td>
+        </tr>
+    }
+</table>
+
+

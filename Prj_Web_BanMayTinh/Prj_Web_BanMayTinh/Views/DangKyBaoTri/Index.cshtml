@@ -1,0 +1,129 @@
+﻿@model IEnumerable<Prj_Web_BanMayTinh.Models.DangKyBaoTri>
+@{
+    ViewData["Title"] = "Danh sách đăng ký bảo trì";
+    Layout = "_Layout";
+}
+
+<!-- Hiển thị thông báo thành công -->
+@if (TempData["SuccessMessage"] != null)
+{
+    <div class="alert alert-success alert-dismissible fade show" role="alert">
+        <i class="bi bi-check-circle"></i> @TempData["SuccessMessage"]
+        <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+    </div>
+}
+
+<!-- Hiển thị thông báo lỗi -->
+@if (TempData["ErrorMessage"] != null)
+{
+    <div class="alert alert-danger alert-dismissible fade show" role="alert">
+        <i class="bi bi-exclamation-triangle"></i> @TempData["ErrorMessage"]
+        <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+    </div>
+}
+
+<div class="d-flex justify-content-between align-items-center mb-3">
+    <h2>@ViewData["Title"]</h2>
+    <a asp-action="Create" class="btn btn-primary">
+        <i class="bi bi-plus-circle"></i> Thêm đăng ký mới
+    </a>
+</div>
+
+<div class="card">
+    <div class="card-body">
+        <table class="table table-striped table-bordered table-hover">
+            <thead class="table-dark">
+                <tr>
+                    <th>STT</th>
+                    <th>Khách hàng / Đơn hàng</th>
+                    <th>Sản phẩm</th>
+                    <th>Gói bảo trì</th>
+                    <th>Giá gói</th>
+                    <th>Ngày bắt đầu</th>
+                    <th>Ngày kết thúc</th>
+                    <th class="text-center">Thao tác</th>
+                </tr>
+            </thead>
+            <tbody>
+                @if (Model != null && Model.Any())
+                {
+                    int stt = 1;
+                    foreach (var item in Model)
+                    {
+                        <tr>
+                            <td>@stt</td>
+                            <td>
+                                @if (item.DonHang != null)
+                                {
+                                    <strong>@item.DonHang.Name</strong><br />
+                                    <small class="text-muted">Mã ĐH: @item.DonHang.MaDonHang</small>
+                                }
+                                else
+                                {
+                                    <span class="text-muted">N/A</span>
+                                }
+                            </td>
+                            <td>@(item.SanPham?.TenSanPham ?? "N/A")</td>
+                            <td>
+                                @if (item.GoiBaoTri != null)
+                                {
+                                    <span class="badge bg-info">@item.GoiBaoTri.TenGoi</span>
+                                }
+                            </td>
+                            <td>
+                                @if (item.GoiBaoTri != null)
+                                {
+                                    @String.Format("{0:N0} đ", item.GoiBaoTri.Gia)
+                                }
+                                else
+                                {
+                                    <span class="text-muted">N/A</span>
+                                }
+                            </td>
+                            <td>@item.NgayBatDau.ToString("dd/MM/yyyy")</td>
+                            <td>@item.NgayKetThuc.ToString("dd/MM/yyyy")</td>
+                            <td class="text-center">
+                                <div class="btn-group" role="group">
+                                    @if (User.IsInRole("Admin"))
+                                    {
+                                        <a asp-action="Edit" asp-route-id="@item.MaDK"
+                                           class="btn btn-sm btn-warning"
+                                           title="Chỉnh sửa">
+                                            <i class="bi bi-pencil"></i> Sửa
+                                        </a>
+
+                                        <!-- Form xóa inline -->
+                                        <form asp-action="Delete" asp-route-id="@item.MaDK"
+                                              method="post"
+                                              style="display:inline;"
+                                              onsubmit="return confirm('Bạn có chắc muốn xóa đăng ký này?')">
+                                            @Html.AntiForgeryToken()
+                                            <button type="submit" class="btn btn-sm btn-danger" title="Xóa">
+                                                <i class="bi bi-trash"></i> Xóa
+                                            </button>
+                                        </form>
+                                    }
+                                    else
+                                    {
+                                        <span class="text-muted"><i>Chỉ Admin mới có quyền</i></span>
+                                    }
+                                </div>
+                            </td>
+
+                        </tr>
+                        stt++;
+                    }
+                }
+                else
+                {
+                    <tr>
+                        <td colspan="7" class="text-center text-muted py-4">
+                            <i class="bi bi-inbox" style="font-size: 2rem;"></i>
+                            <p class="mb-0">Chưa có đăng ký bảo trì nào</p>
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+</div>

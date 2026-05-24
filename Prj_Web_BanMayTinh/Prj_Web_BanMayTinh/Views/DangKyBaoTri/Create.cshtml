@@ -1,0 +1,195 @@
+﻿@model Prj_Web_BanMayTinh.Models.DangKyBaoTri
+@{
+    ViewData["Title"] = "Đăng ký bảo trì";
+    Layout = "_Layout";
+    var maDonHangSelected = Context.Request.Query["maDonHang"].ToString();
+}
+<h2 class="mb-3">@ViewData["Title"]</h2>
+
+<!-- DEBUG: Hiển thị lỗi ModelState -->
+@if (ViewBag.Errors != null)
+{
+    <div class="alert alert-danger">
+        <h4>❌ Lỗi Validation:</h4>
+        <ul>
+            @foreach (var error in ViewBag.Errors)
+            {
+                <li>
+                    <strong>@error.Field:</strong>
+                    <ul>
+                        @foreach (var msg in error.Errors)
+                        {
+                            <li>@msg</li>
+                        }
+                    </ul>
+                </li>
+            }
+        </ul>
+    </div>
+}
+
+<!-- Hiển thị tất cả validation errors -->
+<div asp-validation-summary="All" class="text-danger"></div>
+
+<!-- KHÔNG dùng form - dùng dropdown trực tiếp -->
+<div class="card mb-3">
+    <div class="card-body">
+        <label class="form-label"><strong>Bước 1: Chọn đơn hàng</strong></label>
+        <select class="form-control" id="selectDonHang" onchange="chonDonHang(this.value)">
+            <option value="">-- Chọn đơn hàng --</option>
+            @if (ViewBag.DonHangList != null)
+            {
+                @foreach (var item in ViewBag.DonHangList)
+                {
+                    <option value="@item.Value" selected="@(item.Value == maDonHangSelected)">@item.Text</option>
+                }
+            }
+        </select>
+    </div>
+</div>
+
+<hr />
+
+@if (!string.IsNullOrEmpty(maDonHangSelected))
+{
+    <!-- Form tạo đăng ký bảo trì -->
+    <div class="card">
+        <div class="card-body">
+            <h5 class="card-title">Bước 2: Nhập thông tin bảo trì</h5>
+
+            <form method="post" asp-action="Create" asp-controller="DangKyBaoTri" id="formCreate">
+                @Html.AntiForgeryToken()
+
+                <input type="hidden" asp-for="MaDonHang" value="@maDonHangSelected" />
+
+                <div class="form-group mb-3">
+                    <label>Sản phẩm <span class="text-danger">*</span></label>
+                    <select asp-for="MaSanPham" asp-items="ViewBag.SanPhamList" class="form-control" required>
+                        <option value="">-- Chọn sản phẩm --</option>
+                    </select>
+                    <span asp-validation-for="MaSanPham" class="text-danger"></span>
+                </div>
+
+                <div class="form-group mb-3">
+                    <label>Gói bảo trì <span class="text-danger">*</span></label>
+                    <select asp-for="MaGoiBaoTri" asp-items="ViewBag.GoiBaoTriList" class="form-control" id="selectGoiBaoTri" onchange="hienThiGia()" required>
+                        <option value="">-- Chọn gói --</option>
+                    </select>
+                    <span asp-validation-for="MaGoiBaoTri" class="text-danger"></span>
+
+                    <!-- Hiển thị giá gói bảo trì -->
+                    <div id="giaGoiBaoTri" class="mt-2" style="display:none;">
+                        <div class="alert alert-info mb-0">
+                            <i class="bi bi-tag-fill"></i>
+                            <strong>Giá gói:</strong>
+                            <span id="giaText" class="text-primary fs-5"></span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="form-group mb-3">
+                    <label asp-for="NgayBatDau">Ngày bắt đầu <span class="text-danger">*</span></label>
+                    <input type="date" asp-for="NgayBatDau" class="form-control" required />
+                    <span asp-validation-for="NgayBatDau" class="text-danger"></span>
+                </div>
+
+                <div class="form-group mb-3">
+                    <label asp-for="NgayKetThuc">Ngày kết thúc <span class="text-danger">*</span></label>
+                    <input type="date" asp-for="NgayKetThuc" class="form-control" required />
+                    <span asp-validation-for="NgayKetThuc" class="text-danger"></span>
+                </div>
+
+                <button type="submit" class="btn btn-primary mt-3" onclick="return confirmSubmit()">
+                    <i class="bi bi-save"></i> Lưu đăng ký
+                </button>
+                <a asp-action="Index" class="btn btn-secondary mt-3 ms-2">Quay lại</a>
+            </form>
+        </div>
+    </div>
+}
+else
+{
+    <div class="alert alert-info">
+        <i class="bi bi-info-circle"></i> Vui lòng chọn đơn hàng ở bước 1 để tiếp tục
+    </div>
+}
+
+@section Scripts {
+    <!-- jQuery Validation từ CDN -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-validate/1.19.5/jquery.validate.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-validation-unobtrusive/4.0.0/jquery.validate.unobtrusive.min.js"></script>
+
+    <script>
+        // Lưu thông tin giá gói bảo trì
+        var goiBaoTriData = {
+            @if (ViewBag.GoiBaoTriData != null)
+            {
+                    foreach (var goi in ViewBag.GoiBaoTriData)
+                    {
+                            @:@goi.MaGoiBaoTri: { tenGoi: "@goi.TenGoi", gia: @goi.Gia },
+                    }
+            }
+        };
+
+        function hienThiGia() {
+            var selectGoi = document.getElementById('selectGoiBaoTri');
+            var maGoi = selectGoi.value;
+            var divGia = document.getElementById('giaGoiBaoTri');
+            var spanGia = document.getElementById('giaText');
+
+            if (maGoi && goiBaoTriData[maGoi]) {
+                var gia = goiBaoTriData[maGoi].gia;
+                spanGia.textContent = gia.toLocaleString('vi-VN') + ' đ';
+                divGia.style.display = 'block';
+            } else {
+                divGia.style.display = 'none';
+            }
+        }
+
+        function chonDonHang(maDonHang) {
+            if (maDonHang) {
+                window.location.href = '@Url.Action("Create")?maDonHang=' + maDonHang;
+            } else {
+                window.location.href = '@Url.Action("Create")';
+            }
+        }
+
+        function confirmSubmit() {
+            var maDonHang = document.querySelector('input[name="MaDonHang"]').value;
+            var maSanPham = document.querySelector('select[name="MaSanPham"]').value;
+            var maGoiBaoTri = document.querySelector('select[name="MaGoiBaoTri"]').value;
+            var ngayBatDau = document.querySelector('input[name="NgayBatDau"]').value;
+            var ngayKetThuc = document.querySelector('input[name="NgayKetThuc"]').value;
+
+            console.log('=== DEBUG FORM SUBMIT ===');
+            console.log('MaDonHang:', maDonHang);
+            console.log('MaSanPham:', maSanPham);
+            console.log('MaGoiBaoTri:', maGoiBaoTri);
+            console.log('NgayBatDau:', ngayBatDau);
+            console.log('NgayKetThuc:', ngayKetThuc);
+
+            if (!maSanPham || !maGoiBaoTri || !ngayBatDau || !ngayKetThuc) {
+                alert('Vui lòng điền đầy đủ thông tin!');
+                return false;
+            }
+
+            console.log('Form đang submit...');
+            return true;
+        }
+
+        // Debug: Kiểm tra form có được submit không
+        document.addEventListener('DOMContentLoaded', function() {
+            var form = document.getElementById('formCreate');
+            if (form) {
+                form.addEventListener('submit', function(e) {
+                    console.log('=== FORM SUBMIT EVENT ===');
+                    console.log('Form action:', this.action);
+                    console.log('Form method:', this.method);
+                });
+            }
+
+            // Hiển thị giá nếu đã chọn gói bảo trì
+            hienThiGia();
+        });
+    </script>
+}
